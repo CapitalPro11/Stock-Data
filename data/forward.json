@@ -1,6 +1,6 @@
 {
  "start_date": "2026-11-06",
- "updated_at": "2026-12-03T21:42:07Z",
+ "updated_at": "2026-12-04T11:11:37Z",
  "fee_pct": 0.1,
  "rules": "Jeden Montag: Top 10 nach Score mit Signal Kaufen, gleich gewichtet. 0.1 % Gebühr pro Kauf und Verkauf.",
  "portfolios": {
@@ -19,7 +19,7 @@
      "shares": 0.39072,
      "entry_price": 24.64,
      "entry_date": "2026-11-23",
-     "last_price": 25.22
+     "last_price": 25.44
     },
     {
      "symbol": "TGT",
@@ -33,14 +33,14 @@
      "shares": 0.049371,
      "entry_price": 195.0,
      "entry_date": "2026-11-23",
-     "last_price": 214.6
+     "last_price": 212.9
     },
     {
      "symbol": "GEKTERNA.AT",
      "shares": 0.219202,
      "entry_price": 43.92,
      "entry_date": "2026-11-23",
-     "last_price": 44.6
+     "last_price": 44.98
     },
     {
      "symbol": "PCG",
@@ -61,7 +61,7 @@
      "shares": 0.026218,
      "entry_price": 367.2,
      "entry_date": "2026-11-23",
-     "last_price": 384.6
+     "last_price": 389.8
     },
     {
      "symbol": "ORLY",
@@ -75,7 +75,7 @@
      "shares": 0.03599,
      "entry_price": 267.5,
      "entry_date": "2026-11-23",
-     "last_price": 257.0
+     "last_price": 259.0
     }
    ],
    "cash": -0.0,
@@ -155,6 +155,10 @@
     {
      "d": "2026-12-03",
      "v": 98.1035
+    },
+    {
+     "d": "2026-12-04",
+     "v": 98.3972
     }
    ]
   },
@@ -166,21 +170,21 @@
      "shares": 0.085715,
      "entry_price": 109.9,
      "entry_date": "2026-11-23",
-     "last_price": 115.16
+     "last_price": 114.96
     },
     {
      "symbol": "BAER.SW",
      "shares": 0.146685,
      "entry_price": 64.22,
      "entry_date": "2026-11-23",
-     "last_price": 62.12
+     "last_price": 61.86
     },
     {
      "symbol": "ABN.AS",
      "shares": 0.242724,
      "entry_price": 38.81,
      "entry_date": "2026-11-23",
-     "last_price": 39.81
+     "last_price": 39.44
     },
     {
      "symbol": "RDDT",
@@ -208,21 +212,21 @@
      "shares": 0.515324,
      "entry_price": 18.28,
      "entry_date": "2026-11-23",
-     "last_price": 18.64
+     "last_price": 18.41
     },
     {
      "symbol": "BBVA.MC",
      "shares": 0.431522,
      "entry_price": 21.83,
      "entry_date": "2026-11-23",
-     "last_price": 22.18
+     "last_price": 21.95
     },
     {
      "symbol": "ALPHA.AT",
      "shares": 2.185642,
      "entry_price": 4.31,
      "entry_date": "2026-11-23",
-     "last_price": 4.47
+     "last_price": 4.43
     },
     {
      "symbol": "OXY",
@@ -309,6 +313,10 @@
     {
      "d": "2026-12-03",
      "v": 98.3609
+    },
+    {
+     "d": "2026-12-04",
+     "v": 97.9106
     }
    ]
   },
@@ -390,6 +398,10 @@
     },
     {
      "d": "2026-12-03",
+     "v": 100.3947
+    },
+    {
+     "d": "2026-12-04",
      "v": 100.3947
     }
    ]
@@ -473,6 +485,10 @@
     {
      "d": "2026-12-03",
      "v": 102.2475
+    },
+    {
+     "d": "2026-12-04",
+     "v": 102.6743
     }
    ]
   },
@@ -555,6 +571,10 @@
     {
      "d": "2026-12-03",
      "v": 100.8187
+    },
+    {
+     "d": "2026-12-04",
+     "v": 100.7429
     }
    ]
   }
