@@ -1,12 +1,12 @@
 {
- "checked_at": "2026-12-05T14:38:29Z",
+ "checked_at": "2026-12-07T17:26:19Z",
  "scan_generated_at": "2026-12-05T03:45:36Z",
- "ok": false,
+ "ok": true,
  "sample_size": 40,
  "summary": {
-  "passed": 321,
-  "failed": 5,
-  "skipped": 1
+  "passed": 326,
+  "failed": 1,
+  "skipped": 0
  },
  "checks": [
   {
@@ -214,8 +214,8 @@
    "symbol": "ASML.AS",
    "field": "eps",
    "ours": 34.98,
-   "yahoo": 32.12,
-   "ok": false
+   "yahoo": 34.98,
+   "ok": true
   },
   {
    "symbol": "ASML.AS",
@@ -246,1280 +246,1252 @@
    "ok": true
   },
   {
-   "symbol": "AIG",
+   "symbol": "EG",
    "field": "currency",
    "ours": "USD",
    "yahoo": "USD",
    "ok": true
   },
   {
-   "symbol": "AIG",
+   "symbol": "EG",
    "field": "price",
-   "ours": 80.25,
-   "yahoo": 80.25,
+   "ours": 416.28,
+   "yahoo": 416.28,
    "ok": true,
-   "second": 80.25,
+   "second": 416.28,
    "second_source": "Nasdaq",
-   "stooq": 80.25
+   "stooq": 416.28
   },
   {
-   "symbol": "AIG",
+   "symbol": "EG",
    "field": "change_pct_1d",
-   "ours": 0.87,
-   "yahoo": 0.8673,
+   "ours": -0.21,
+   "yahoo": -0.2086,
    "ok": true
   },
   {
-   "symbol": "AIG",
+   "symbol": "EG",
    "field": "eps",
-   "ours": 6.13,
-   "yahoo": 6.15,
+   "ours": 47.85,
+   "yahoo": 47.85,
    "ok": true
   },
   {
-   "symbol": "AIG",
+   "symbol": "EG",
    "field": "profit_margin",
-   "ours": 0.1184,
-   "yahoo": 0.1184,
+   "ours": 0.1168,
+   "yahoo": 0.1168,
    "ok": true
   },
   {
-   "symbol": "AIG",
+   "symbol": "EG",
    "field": "rsi14",
-   "ours": 47.98,
-   "yahoo": 47.9812,
+   "ours": 50.55,
+   "yahoo": 50.548,
    "ok": true
   },
   {
-   "symbol": "AIG",
+   "symbol": "EG",
    "field": "sma50",
-   "ours": 79.6,
-   "yahoo": 79.6022,
+   "ours": 399.29,
+   "yahoo": 399.2911,
    "ok": true
   },
   {
-   "symbol": "AIG",
+   "symbol": "EG",
    "field": "macd_hist",
-   "ours": -0.2543,
-   "yahoo": -0.2543,
+   "ours": -2.393,
+   "yahoo": -2.393,
    "ok": true
   },
   {
-   "symbol": "SNA",
+   "symbol": "CNP",
    "field": "currency",
    "ours": "USD",
    "yahoo": "USD",
    "ok": true
   },
   {
-   "symbol": "SNA",
+   "symbol": "CNP",
    "field": "price",
-   "ours": 360.88,
-   "yahoo": 360.88,
+   "ours": 41.88,
+   "yahoo": 41.88,
    "ok": true,
-   "second": 360.88,
+   "second": 41.88,
    "second_source": "Nasdaq",
-   "stooq": 360.88
+   "stooq": 41.88
   },
   {
-   "symbol": "SNA",
+   "symbol": "CNP",
    "field": "change_pct_1d",
-   "ours": 0.88,
-   "yahoo": 0.8834,
+   "ours": 0.22,
+   "yahoo": 0.2154,
    "ok": true
   },
   {
-   "symbol": "SNA",
+   "symbol": "CNP",
    "field": "eps",
-   "ours": 19.25,
-   "yahoo": 19.39,
+   "ours": 1.74,
+   "yahoo": 1.74,
    "ok": true
   },
   {
-   "symbol": "SNA",
+   "symbol": "CNP",
    "field": "profit_margin",
-   "ours": 0.1921,
-   "yahoo": 0.1921,
+   "ours": 0.1176,
+   "yahoo": 0.1176,
    "ok": true
   },
   {
-   "symbol": "SNA",
+   "symbol": "CNP",
    "field": "rsi14",
-   "ours": 50.63,
-   "yahoo": 50.6256,
+   "ours": 64.12,
+   "yahoo": 64.1225,
    "ok": true
   },
   {
-   "symbol": "SNA",
+   "symbol": "CNP",
    "field": "sma50",
-   "ours": 360.86,
-   "yahoo": 360.8644,
+   "ours": 39.85,
+   "yahoo": 39.8474,
    "ok": true
   },
   {
-   "symbol": "SNA",
+   "symbol": "CNP",
    "field": "macd_hist",
-   "ours": 0.1006,
-   "yahoo": 0.1006,
+   "ours": 0.1733,
+   "yahoo": 0.1733,
    "ok": true
   },
   {
-   "symbol": "ALNY",
+   "symbol": "DTE",
    "field": "currency",
    "ours": "USD",
    "yahoo": "USD",
    "ok": true
   },
   {
-   "symbol": "ALNY",
+   "symbol": "DTE",
    "field": "price",
-   "ours": 176.68,
-   "yahoo": 176.68,
+   "ours": 138.06,
+   "yahoo": 138.06,
    "ok": true,
-   "second": 176.68,
+   "second": 138.06,
    "second_source": "Nasdaq",
-   "stooq": 176.68
+   "stooq": 138.06
   },
   {
-   "symbol": "ALNY",
+   "symbol": "DTE",
    "field": "change_pct_1d",
-   "ours": -0.15,
-   "yahoo": -0.1469,
+   "ours": -0.48,
+   "yahoo": -0.483,
    "ok": true
   },
   {
-   "symbol": "ALNY",
+   "symbol": "DTE",
    "field": "eps",
-   "ours": 19.8,
-   "yahoo": 19.8,
+   "ours": 6.56,
+   "yahoo": 6.56,
    "ok": true
   },
   {
-   "symbol": "ALNY",
+   "symbol": "DTE",
    "field": "profit_margin",
-   "ours": 0.5285,
-   "yahoo": 0.5285,
+   "ours": 0.0821,
+   "yahoo": 0.0821,
    "ok": true
   },
   {
-   "symbol": "ALNY",
+   "symbol": "DTE",
    "field": "rsi14",
-   "ours": 53.49,
-   "yahoo": 53.4916,
+   "ours": 56.69,
+   "yahoo": 56.6923,
    "ok": true
   },
   {
-   "symbol": "ALNY",
+   "symbol": "DTE",
    "field": "sma50",
-   "ours": 194.56,
-   "yahoo": 194.56,
+   "ours": 132.58,
+   "yahoo": 132.5846,
    "ok": true
   },
   {
-   "symbol": "ALNY",
+   "symbol": "DTE",
    "field": "macd_hist",
-   "ours": 4.9726,
-   "yahoo": 4.9726,
+   "ours": -0.2021,
+   "yahoo": -0.2021,
    "ok": true
   },
   {
-   "symbol": "ALB",
+   "symbol": "DPZ",
    "field": "currency",
    "ours": "USD",
    "yahoo": "USD",
    "ok": true
   },
   {
-   "symbol": "ALB",
+   "symbol": "DPZ",
    "field": "price",
-   "ours": 84.76,
-   "yahoo": 84.76,
+   "ours": 357.7,
+   "yahoo": 357.7,
    "ok": true,
-   "second": 84.76,
+   "second": 357.7,
    "second_source": "Nasdaq",
-   "stooq": 84.76
+   "stooq": 357.7
   },
   {
-   "symbol": "ALB",
+   "symbol": "DPZ",
    "field": "change_pct_1d",
-   "ours": -1.17,
-   "yahoo": -1.166,
+   "ours": 0.35,
+   "yahoo": 0.3479,
    "ok": true
   },
   {
-   "symbol": "ALB",
+   "symbol": "DPZ",
    "field": "eps",
-   "ours": 4.22,
-   "yahoo": 4.15,
+   "ours": 17.99,
+   "yahoo": 17.99,
    "ok": true
   },
   {
-   "symbol": "ALB",
+   "symbol": "DPZ",
    "field": "profit_margin",
-   "ours": 0.1108,
-   "yahoo": 0.1108,
+   "ours": 0.1203,
+   "yahoo": 0.1203,
    "ok": true
   },
   {
-   "symbol": "ALB",
+   "symbol": "DPZ",
    "field": "rsi14",
-   "ours": 41.31,
-   "yahoo": 41.3109,
+   "ours": 64.8,
+   "yahoo": 64.8038,
    "ok": true
   },
   {
-   "symbol": "ALB",
+   "symbol": "DPZ",
    "field": "sma50",
-   "ours": 94.26,
-   "yahoo": 94.2592,
+   "ours": 324.36,
+   "yahoo": 324.363,
    "ok": true
   },
   {
-   "symbol": "ALB",
+   "symbol": "DPZ",
    "field": "macd_hist",
-   "ours": 0.5429,
-   "yahoo": 0.5429,
+   "ours": -0.6122,
+   "yahoo": -0.6122,
    "ok": true
   },
   {
-   "symbol": "ROL",
+   "symbol": "NI",
    "field": "currency",
    "ours": "USD",
    "yahoo": "USD",
    "ok": true
   },
   {
-   "symbol": "ROL",
+   "symbol": "NI",
    "field": "price",
-   "ours": 37.16,
-   "yahoo": 37.16,
+   "ours": 44.69,
+   "yahoo": 44.69,
    "ok": true,
-   "second": 37.16,
+   "second": 44.69,
    "second_source": "Nasdaq",
-   "stooq": 37.16
+   "stooq": 44.69
   },
   {
-   "symbol": "ROL",
+   "symbol": "NI",
    "field": "change_pct_1d",
-   "ours": 0.81,
-   "yahoo": 0.8139,
+   "ours": -0.27,
+   "yahoo": -0.2678,
    "ok": true
   },
   {
-   "symbol": "ROL",
+   "symbol": "NI",
    "field": "eps",
-   "ours": 1.09,
-   "yahoo": 1.09,
+   "ours": 1.95,
+   "yahoo": 1.95,
    "ok": true
   },
   {
-   "symbol": "ROL",
+   "symbol": "NI",
    "field": "profit_margin",
-   "ours": 0.1319,
-   "yahoo": 0.1319,
+   "ours": 0.1351,
+   "yahoo": 0.1351,
    "ok": true
   },
   {
-   "symbol": "ROL",
+   "symbol": "NI",
    "field": "rsi14",
-   "ours": 50.6,
-   "yahoo": 50.6006,
+   "ours": 52.59,
+   "yahoo": 52.594,
    "ok": true
   },
   {
-   "symbol": "ROL",
+   "symbol": "NI",
    "field": "sma50",
-   "ours": 34.97,
-   "yahoo": 34.9658,
+   "ours": 43.07,
+   "yahoo": 43.0679,
    "ok": true
   },
   {
-   "symbol": "ROL",
+   "symbol": "NI",
    "field": "macd_hist",
-   "ours": -0.3142,
-   "yahoo": -0.3142,
+   "ours": -0.1659,
+   "yahoo": -0.1659,
    "ok": true
   },
   {
-   "symbol": "TROW",
+   "symbol": "MRK",
    "field": "currency",
    "ours": "USD",
    "yahoo": "USD",
    "ok": true
   },
   {
-   "symbol": "TROW",
+   "symbol": "MRK",
    "field": "price",
-   "ours": 104.38,
-   "yahoo": 104.38,
+   "ours": 144.56,
+   "yahoo": 144.56,
    "ok": true,
-   "second": 104.38,
+   "second": 144.56,
    "second_source": "Nasdaq",
-   "stooq": 104.38
+   "stooq": 144.56
   },
   {
-   "symbol": "TROW",
+   "symbol": "MRK",
    "field": "change_pct_1d",
-   "ours": -0.15,
-   "yahoo": -0.1531,
+   "ours": 1.27,
+   "yahoo": 1.2679,
    "ok": true
   },
   {
-   "symbol": "TROW",
+   "symbol": "MRK",
    "field": "eps",
-   "ours": 9.88,
-   "yahoo": 9.88,
+   "ours": 0.99,
+   "yahoo": 0.99,
    "ok": true
   },
   {
-   "symbol": "TROW",
+   "symbol": "MRK",
    "field": "profit_margin",
-   "ours": 0.284,
-   "yahoo": 0.284,
+   "ours": 0.0364,
+   "yahoo": 0.0364,
    "ok": true
   },
   {
-   "symbol": "TROW",
+   "symbol": "MRK",
    "field": "rsi14",
-   "ours": 46.99,
-   "yahoo": 46.9862,
+   "ours": 53.47,
+   "yahoo": 53.4729,
    "ok": true
   },
   {
-   "symbol": "TROW",
+   "symbol": "MRK",
    "field": "sma50",
-   "ours": 105.08,
-   "yahoo": 105.0754,
+   "ours": 144.23,
+   "yahoo": 144.2346,
    "ok": true
   },
   {
-   "symbol": "TROW",
+   "symbol": "MRK",
    "field": "macd_hist",
-   "ours": -0.2759,
-   "yahoo": -0.2759,
+   "ours": 0.5038,
+   "yahoo": 0.5038,
    "ok": true
   },
   {
-   "symbol": "FERG",
+   "symbol": "MELI",
    "field": "currency",
    "ours": "USD",
    "yahoo": "USD",
    "ok": true
   },
   {
-   "symbol": "FERG",
+   "symbol": "MELI",
    "field": "price",
-   "ours": 258.83,
-   "yahoo": 258.83,
+   "ours": 1479.54,
+   "yahoo": 1479.54,
    "ok": true,
-   "second": 258.83,
+   "second": 1479.54,
    "second_source": "Nasdaq",
-   "stooq": 258.83
+   "stooq": 1479.54
   },
   {
-   "symbol": "FERG",
+   "symbol": "MELI",
    "field": "change_pct_1d",
-   "ours": -0.69,
-   "yahoo": -0.6906,
+   "ours": -1.13,
+   "yahoo": -1.1326,
    "ok": true
   },
   {
-   "symbol": "FERG",
+   "symbol": "MELI",
    "field": "eps",
-   "ours": 10.77,
-   "yahoo": 10.57,
+   "ours": 37.28,
+   "yahoo": 37.28,
    "ok": true
   },
   {
-   "symbol": "FERG",
+   "symbol": "MELI",
    "field": "profit_margin",
-   "ours": 0.0604,
-   "yahoo": 0.0604,
+   "ours": 0.0491,
+   "yahoo": 0.0491,
    "ok": true
   },
   {
-   "symbol": "FERG",
+   "symbol": "MELI",
    "field": "rsi14",
-   "ours": 58.9,
-   "yahoo": 58.8993,
+   "ours": 42.58,
+   "yahoo": 42.5801,
    "ok": true
   },
   {
-   "symbol": "FERG",
+   "symbol": "MELI",
    "field": "sma50",
-   "ours": 237.87,
-   "yahoo": 237.8727,
+   "ours": 1651.49,
+   "yahoo": 1651.4936,
    "ok": true
   },
   {
-   "symbol": "FERG",
+   "symbol": "MELI",
    "field": "macd_hist",
-   "ours": -0.0551,
-   "yahoo": -0.0551,
+   "ours": 18.3703,
+   "yahoo": 18.3703,
    "ok": true
   },
   {
-   "symbol": "COO",
+   "symbol": "CDNS",
    "field": "currency",
    "ours": "USD",
    "yahoo": "USD",
    "ok": true
   },
   {
-   "symbol": "COO",
+   "symbol": "CDNS",
    "field": "price",
-   "ours": 61.06,
-   "yahoo": 61.06,
+   "ours": 292.62,
+   "yahoo": 292.62,
    "ok": true,
-   "second": 61.06,
+   "second": 292.62,
    "second_source": "Nasdaq",
-   "stooq": 61.06
+   "stooq": 292.62
   },
   {
-   "symbol": "COO",
+   "symbol": "CDNS",
    "field": "change_pct_1d",
-   "ours": 5.68,
-   "yahoo": 5.6767,
+   "ours": -4.44,
+   "yahoo": -4.435,
    "ok": true
   },
   {
-   "symbol": "COO",
+   "symbol": "CDNS",
    "field": "eps",
-   "ours": 3.08,
-   "yahoo": 3.08,
+   "ours": 5.03,
+   "yahoo": 5.03,
    "ok": true
   },
   {
-   "symbol": "COO",
+   "symbol": "CDNS",
    "field": "profit_margin",
-   "ours": 0.1405,
-   "yahoo": 0.1405,
+   "ours": 0.2251,
+   "yahoo": 0.2251,
    "ok": true
   },
   {
-   "symbol": "COO",
+   "symbol": "CDNS",
    "field": "rsi14",
-   "ours": 51.56,
-   "yahoo": 51.5588,
+   "ours": 40.47,
+   "yahoo": 40.4736,
    "ok": true
   },
   {
-   "symbol": "COO",
+   "symbol": "CDNS",
    "field": "sma50",
-   "ours": 59.4,
-   "yahoo": 59.402,
+   "ours": 324.27,
+   "yahoo": 324.2686,
    "ok": true
   },
   {
-   "symbol": "COO",
+   "symbol": "CDNS",
    "field": "macd_hist",
-   "ours": -0.286,
-   "yahoo": -0.286,
+   "ours": -0.1764,
+   "yahoo": -0.1764,
    "ok": true
   },
   {
-   "symbol": "CASY",
+   "symbol": "AMCR",
    "field": "currency",
    "ours": "USD",
    "yahoo": "USD",
    "ok": true
   },
   {
-   "symbol": "CASY",
+   "symbol": "AMCR",
    "field": "price",
-   "ours": 722.52,
-   "yahoo": 722.52,
+   "ours": 45.38,
+   "yahoo": 45.38,
    "ok": true,
-   "second": 722.52,
+   "second": 45.38,
    "second_source": "Nasdaq",
-   "stooq": 722.52
+   "stooq": 45.38
   },
   {
-   "symbol": "CASY",
+   "symbol": "AMCR",
    "field": "change_pct_1d",
-   "ours": 1.68,
-   "yahoo": 1.6789,
+   "ours": 1.54,
+   "yahoo": 1.544,
    "ok": true
   },
   {
-   "symbol": "CASY",
+   "symbol": "AMCR",
    "field": "eps",
-   "ours": 20.76,
-   "yahoo": 20.76,
+   "ours": 2.34,
+   "yahoo": 2.34,
    "ok": true
   },
   {
-   "symbol": "CASY",
+   "symbol": "AMCR",
    "field": "profit_margin",
-   "ours": 0.0414,
-   "yahoo": 0.0414,
+   "ours": 0.0455,
+   "yahoo": 0.0455,
    "ok": true
   },
   {
-   "symbol": "CASY",
+   "symbol": "AMCR",
    "field": "rsi14",
-   "ours": 60.56,
-   "yahoo": 60.5597,
+   "ours": 57.22,
+   "yahoo": 57.2173,
    "ok": true
   },
   {
-   "symbol": "CASY",
+   "symbol": "AMCR",
    "field": "sma50",
-   "ours": 674.34,
-   "yahoo": 674.344,
+   "ours": 43.66,
+   "yahoo": 43.6604,
    "ok": true
   },
   {
-   "symbol": "CASY",
+   "symbol": "AMCR",
    "field": "macd_hist",
-   "ours": 0.9408,
-   "yahoo": 0.9408,
+   "ours": 0.1575,
+   "yahoo": 0.1575,
    "ok": true
   },
   {
-   "symbol": "JPM",
+   "symbol": "CCI",
    "field": "currency",
    "ours": "USD",
    "yahoo": "USD",
    "ok": true
   },
   {
-   "symbol": "JPM",
+   "symbol": "CCI",
    "field": "price",
-   "ours": 317.85,
-   "yahoo": 317.85,
+   "ours": 85.9,
+   "yahoo": 85.9,
    "ok": true,
-   "second": 317.85,
+   "second": 85.9,
    "second_source": "Nasdaq",
-   "stooq": 317.85
+   "stooq": 85.9
   },
   {
-   "symbol": "JPM",
+   "symbol": "CCI",
    "field": "change_pct_1d",
-   "ours": -0.95,
-   "yahoo": -0.9535,
+   "ours": 3.74,
+   "yahoo": 3.744,
    "ok": true
   },
   {
-   "symbol": "JPM",
+   "symbol": "CCI",
    "field": "eps",
-   "ours": 23.84,
-   "yahoo": 23.84,
+   "ours": 2.49,
+   "yahoo": 2.49,
    "ok": true
   },
   {
-   "symbol": "JPM",
+   "symbol": "CCI",
    "field": "profit_margin",
-   "ours": 0.3459,
-   "yahoo": 0.3459,
+   "ours": 0.2013,
+   "yahoo": 0.2013,
    "ok": true
   },
   {
-   "symbol": "JPM",
+   "symbol": "CCI",
    "field": "rsi14",
-   "ours": 39.71,
-   "yahoo": 39.711,
+   "ours": 54.65,
+   "yahoo": 54.6537,
    "ok": true
   },
   {
-   "symbol": "JPM",
+   "symbol": "CCI",
    "field": "sma50",
-   "ours": 332.42,
-   "yahoo": 332.4193,
+   "ours": 81.4,
+   "yahoo": 81.404,
    "ok": true
   },
   {
-   "symbol": "JPM",
+   "symbol": "CCI",
    "field": "macd_hist",
-   "ours": -0.2931,
-   "yahoo": -0.2931,
+   "ours": -0.361,
+   "yahoo": -0.361,
    "ok": true
   },
   {
-   "symbol": "DOV",
+   "symbol": "MTB",
    "field": "currency",
    "ours": "USD",
    "yahoo": "USD",
    "ok": true
   },
   {
-   "symbol": "DOV",
+   "symbol": "MTB",
    "field": "price",
-   "ours": 211.12,
-   "yahoo": 211.12,
+   "ours": 206.98,
+   "yahoo": 206.98,
    "ok": true,
-   "second": 211.12,
+   "second": 206.98,
    "second_source": "Nasdaq",
-   "stooq": 211.12
+   "stooq": 206.98
   },
   {
-   "symbol": "DOV",
+   "symbol": "MTB",
    "field": "change_pct_1d",
-   "ours": -0.3,
-   "yahoo": -0.2975,
+   "ours": -0.67,
+   "yahoo": -0.6671,
    "ok": true
   },
   {
-   "symbol": "DOV",
+   "symbol": "MTB",
    "field": "eps",
-   "ours": 8.57,
-   "yahoo": 8.83,
-   "ok": false
+   "ours": 19.14,
+   "yahoo": 19.14,
+   "ok": true
   },
   {
-   "symbol": "DOV",
+   "symbol": "MTB",
    "field": "profit_margin",
-   "ours": 0.136,
-   "yahoo": 0.136,
+   "ours": 0.3187,
+   "yahoo": 0.3187,
    "ok": true
   },
   {
-   "symbol": "DOV",
+   "symbol": "MTB",
    "field": "rsi14",
-   "ours": 58.5,
-   "yahoo": 58.5038,
+   "ours": 37.98,
+   "yahoo": 37.9823,
    "ok": true
   },
   {
-   "symbol": "DOV",
+   "symbol": "MTB",
    "field": "sma50",
-   "ours": 200.69,
-   "yahoo": 200.6946,
+   "ours": 216.01,
+   "yahoo": 216.014,
    "ok": true
   },
   {
-   "symbol": "DOV",
+   "symbol": "MTB",
    "field": "macd_hist",
-   "ours": 0.558,
-   "yahoo": 0.558,
+   "ours": -0.3953,
+   "yahoo": -0.3953,
    "ok": true
   },
   {
-   "symbol": "AMD",
+   "symbol": "DVN",
    "field": "currency",
    "ours": "USD",
    "yahoo": "USD",
    "ok": true
   },
   {
-   "symbol": "AMD",
+   "symbol": "DVN",
    "field": "price",
-   "ours": 451.14,
-   "yahoo": 451.14,
+   "ours": 43.59,
+   "yahoo": 43.59,
    "ok": true,
-   "second": 451.14,
+   "second": 43.59,
    "second_source": "Nasdaq",
-   "stooq": 451.14
+   "stooq": 43.59
   },
   {
-   "symbol": "AMD",
+   "symbol": "DVN",
    "field": "change_pct_1d",
-   "ours": -8.01,
-   "yahoo": -8.0113,
+   "ours": 0.39,
+   "yahoo": 0.3915,
    "ok": true
   },
   {
-   "symbol": "AMD",
+   "symbol": "DVN",
    "field": "eps",
-   "ours": 4.68,
-   "yahoo": 4.68,
+   "ours": 4.26,
+   "yahoo": 4.26,
    "ok": true
   },
   {
-   "symbol": "AMD",
+   "symbol": "DVN",
    "field": "profit_margin",
-   "ours": 0.1677,
-   "yahoo": 0.1677,
+   "ours": 0.1628,
+   "yahoo": 0.1628,
    "ok": true
   },
   {
-   "symbol": "AMD",
+   "symbol": "DVN",
    "field": "rsi14",
-   "ours": 45.57,
-   "yahoo": 45.5656,
+   "ours": 45.55,
+   "yahoo": 45.5494,
    "ok": true
   },
   {
-   "symbol": "AMD",
+   "symbol": "DVN",
    "field": "sma50",
-   "ours": 530.9,
-   "yahoo": 530.896,
+   "ours": 46.61,
+   "yahoo": 46.6124,
    "ok": true
   },
   {
-   "symbol": "AMD",
+   "symbol": "DVN",
    "field": "macd_hist",
-   "ours": 2.3545,
-   "yahoo": 2.3545,
+   "ours": 0.3268,
+   "yahoo": 0.3268,
    "ok": true
   },
   {
-   "symbol": "SHOP",
+   "symbol": "HPE",
    "field": "currency",
    "ours": "USD",
    "yahoo": "USD",
    "ok": true
   },
   {
-   "symbol": "SHOP",
+   "symbol": "HPE",
    "field": "price",
-   "ours": 141.67,
-   "yahoo": 141.67,
+   "ours": 46.22,
+   "yahoo": 46.22,
    "ok": true,
-   "second": 141.67,
+   "second": 46.22,
    "second_source": "Nasdaq",
-   "stooq": 141.67
+   "stooq": 46.22
   },
   {
-   "symbol": "SHOP",
+   "symbol": "HPE",
    "field": "change_pct_1d",
-   "ours": 0.53,
-   "yahoo": 0.5322,
+   "ours": -3.73,
+   "yahoo": -3.7284,
    "ok": true
   },
   {
-   "symbol": "SHOP",
+   "symbol": "HPE",
    "field": "eps",
-   "ours": 1.63,
-   "yahoo": 1.63,
+   "ours": 3.07,
+   "yahoo": 3.07,
    "ok": true
   },
   {
-   "symbol": "SHOP",
+   "symbol": "HPE",
    "field": "profit_margin",
-   "ours": 0.1501,
-   "yahoo": 0.1501,
+   "ours": 0.0948,
+   "yahoo": 0.0948,
    "ok": true
   },
   {
-   "symbol": "SHOP",
+   "symbol": "HPE",
    "field": "rsi14",
-   "ours": 47.6,
-   "yahoo": 47.6008,
+   "ours": 46.47,
+   "yahoo": 46.467,
    "ok": true
   },
   {
-   "symbol": "SHOP",
+   "symbol": "HPE",
    "field": "sma50",
-   "ours": 153.68,
-   "yahoo": 153.6776,
+   "ours": 54.96,
+   "yahoo": 54.9638,
    "ok": true
   },
   {
-   "symbol": "SHOP",
+   "symbol": "HPE",
    "field": "macd_hist",
-   "ours": 1.1318,
-   "yahoo": 1.1318,
+   "ours": 0.7995,
+   "yahoo": 0.7995,
    "ok": true
   },
   {
-   "symbol": "TMUS",
+   "symbol": "AEE",
    "field": "currency",
    "ours": "USD",
    "yahoo": "USD",
    "ok": true
   },
   {
-   "symbol": "TMUS",
+   "symbol": "AEE",
    "field": "price",
-   "ours": 168.17,
-   "yahoo": 168.17,
+   "ours": 113.76,
+   "yahoo": 113.76,
    "ok": true,
-   "second": 168.17,
+   "second": 113.76,
    "second_source": "Nasdaq",
-   "stooq": 168.17
+   "stooq": 113.76
   },
   {
-   "symbol": "TMUS",
+   "symbol": "AEE",
    "field": "change_pct_1d",
-   "ours": -0.33,
-   "yahoo": -0.326,
+   "ours": -0.42,
+   "yahoo": -0.4202,
    "ok": true
   },
   {
-   "symbol": "TMUS",
+   "symbol": "AEE",
    "field": "eps",
-   "ours": 10.37,
-   "yahoo": 10.37,
+   "ours": 5.75,
+   "yahoo": 5.75,
    "ok": true
   },
   {
-   "symbol": "TMUS",
+   "symbol": "AEE",
    "field": "profit_margin",
-   "ours": 0.1205,
-   "yahoo": 0.1205,
+   "ours": 0.1863,
+   "yahoo": 0.1863,
    "ok": true
   },
   {
-   "symbol": "TMUS",
+   "symbol": "AEE",
    "field": "rsi14",
-   "ours": 54.47,
-   "yahoo": 54.4732,
+   "ours": 57.6,
+   "yahoo": 57.5953,
    "ok": true
   },
   {
-   "symbol": "TMUS",
+   "symbol": "AEE",
    "field": "sma50",
-   "ours": 160.97,
-   "yahoo": 160.9689,
+   "ours": 108.49,
+   "yahoo": 108.4944,
    "ok": true
   },
   {
-   "symbol": "TMUS",
+   "symbol": "AEE",
    "field": "macd_hist",
-   "ours": 0.2027,
-   "yahoo": 0.2027,
+   "ours": -0.234,
+   "yahoo": -0.234,
    "ok": true
   },
   {
-   "symbol": "RMD",
+   "symbol": "GE",
    "field": "currency",
    "ours": "USD",
    "yahoo": "USD",
    "ok": true
   },
   {
-   "symbol": "RMD",
+   "symbol": "GE",
    "field": "price",
-   "ours": 239.68,
-   "yahoo": 239.68,
+   "ours": 336.82,
+   "yahoo": 336.82,
    "ok": true,
-   "second": 239.68,
+   "second": 336.82,
    "second_source": "Nasdaq",
-   "stooq": 239.68
+   "stooq": 336.82
   },
   {
-   "symbol": "RMD",
+   "symbol": "GE",
    "field": "change_pct_1d",
-   "ours": 1.99,
-   "yahoo": 1.9915,
+   "ours": -0.8,
+   "yahoo": -0.8011,
    "ok": true
   },
   {
-   "symbol": "RMD",
+   "symbol": "GE",
    "field": "eps",
-   "ours": 10.98,
-   "yahoo": 10.98,
+   "ours": 8.75,
+   "yahoo": 8.75,
    "ok": true
   },
   {
-   "symbol": "RMD",
+   "symbol": "GE",
    "field": "profit_margin",
-   "ours": 0.2779,
-   "yahoo": 0.2779,
+   "ours": 0.1731,
+   "yahoo": 0.1731,
    "ok": true
   },
   {
-   "symbol": "RMD",
+   "symbol": "GE",
    "field": "rsi14",
-   "ours": 51.81,
-   "yahoo": 51.8131,
+   "ours": 58.54,
+   "yahoo": 58.5356,
    "ok": true
   },
   {
-   "symbol": "RMD",
+   "symbol": "GE",
    "field": "sma50",
-   "ours": 236.05,
-   "yahoo": 236.0532,
+   "ours": 316.39,
+   "yahoo": 316.3902,
    "ok": true
   },
   {
-   "symbol": "RMD",
+   "symbol": "GE",
    "field": "macd_hist",
-   "ours": -0.4873,
-   "yahoo": -0.4873,
+   "ours": 1.3184,
+   "yahoo": 1.3184,
    "ok": true
   },
   {
-   "symbol": "SBMO.AS",
+   "symbol": "RYA.IR",
    "field": "currency",
    "ours": "EUR",
    "yahoo": "EUR",
    "ok": true
   },
   {
-   "symbol": "SBMO.AS",
+   "symbol": "RYA.IR",
    "field": "price",
-   "ours": 36.56,
-   "yahoo": 36.56,
+   "ours": 25.21,
+   "yahoo": 25.21,
    "ok": true,
    "second": null,
    "second_source": null,
    "stooq": null
   },
   {
-   "symbol": "SBMO.AS",
+   "symbol": "RYA.IR",
    "field": "change_pct_1d",
-   "ours": -0.87,
-   "yahoo": -0.8677,
+   "ours": -0.32,
+   "yahoo": -0.3163,
    "ok": true
   },
   {
-   "symbol": "SBMO.AS",
+   "symbol": "RYA.IR",
    "field": "eps",
-   "ours": 4.57,
-   "yahoo": 4.57,
+   "ours": 1.71,
+   "yahoo": 1.71,
    "ok": true
   },
   {
-   "symbol": "SBMO.AS",
+   "symbol": "RYA.IR",
    "field": "profit_margin",
-   "ours": 0.1582,
-   "yahoo": 0.1582,
+   "ours": 0.1127,
+   "yahoo": 0.1127,
    "ok": true
   },
   {
-   "symbol": "SBMO.AS",
+   "symbol": "RYA.IR",
    "field": "rsi14",
-   "ours": 64.13,
-   "yahoo": 64.1342,
+   "ours": 54.77,
+   "yahoo": 54.7739,
    "ok": true
   },
   {
-   "symbol": "SBMO.AS",
+   "symbol": "RYA.IR",
    "field": "sma50",
-   "ours": 34.55,
-   "yahoo": 34.5492,
+   "ours": 24.15,
+   "yahoo": 24.1516,
    "ok": true
   },
   {
-   "symbol": "SBMO.AS",
+   "symbol": "RYA.IR",
    "field": "macd_hist",
-   "ours": 0.5065,
-   "yahoo": 0.5065,
+   "ours": -0.0868,
+   "yahoo": -0.0868,
    "ok": true
   },
   {
-   "symbol": "NG.L",
-   "field": "currency",
-   "ours": "GBp",
-   "yahoo": "GBp",
-   "ok": true
-  },
-  {
-   "symbol": "NG.L",
-   "field": "price",
-   "ours": 1267.5,
-   "yahoo": 1267.5,
-   "ok": true,
-   "second": null,
-   "second_source": null,
-   "stooq": null
-  },
-  {
-   "symbol": "NG.L",
-   "field": "change_pct_1d",
-   "ours": 0.4,
-   "yahoo": 0.396,
-   "ok": true
-  },
-  {
-   "symbol": "NG.L",
-   "field": "eps",
-   "ours": 0.8,
-   "yahoo": 0.8,
-   "ok": true
-  },
-  {
-   "symbol": "NG.L",
-   "field": "profit_margin",
-   "ours": 0.2115,
-   "yahoo": 0.2115,
-   "ok": true
-  },
-  {
-   "symbol": "NG.L",
-   "field": "rsi14",
-   "ours": 58.92,
-   "yahoo": 58.9232,
-   "ok": true
-  },
-  {
-   "symbol": "NG.L",
-   "field": "sma50",
-   "ours": 1216.49,
-   "yahoo": 1216.4917,
-   "ok": true
-  },
-  {
-   "symbol": "NG.L",
-   "field": "macd_hist",
-   "ours": -1.0586,
-   "yahoo": -1.0586,
-   "ok": true
-  },
-  {
-   "symbol": "HM-B.ST",
-   "field": "currency",
-   "ours": "SEK",
-   "yahoo": "SEK",
-   "ok": true
-  },
-  {
-   "symbol": "HM-B.ST",
-   "field": "price",
-   "ours": 183.7,
-   "yahoo": 183.7,
-   "ok": true,
-   "second": null,
-   "second_source": null,
-   "stooq": null
-  },
-  {
-   "symbol": "HM-B.ST",
-   "field": "change_pct_1d",
-   "ours": 0.74,
-   "yahoo": 0.7403,
-   "ok": true
-  },
-  {
-   "symbol": "HM-B.ST",
-   "field": "eps",
-   "ours": 8.25,
-   "yahoo": 8.25,
-   "ok": true
-  },
-  {
-   "symbol": "HM-B.ST",
-   "field": "profit_margin",
-   "ours": 0.0597,
-   "yahoo": 0.0597,
-   "ok": true
-  },
-  {
-   "symbol": "HM-B.ST",
-   "field": "rsi14",
-   "ours": 61.68,
-   "yahoo": 61.6842,
-   "ok": true
-  },
-  {
-   "symbol": "HM-B.ST",
-   "field": "sma50",
-   "ours": 171.67,
-   "yahoo": 171.6697,
-   "ok": true
-  },
-  {
-   "symbol": "HM-B.ST",
-   "field": "macd_hist",
-   "ours": -0.2265,
-   "yahoo": -0.2265,
-   "ok": true
-  },
-  {
-   "symbol": "NOVO-B.CO",
-   "field": "currency",
-   "ours": "DKK",
-   "yahoo": "DKK",
-   "ok": true
-  },
-  {
-   "symbol": "NOVO-B.CO",
-   "field": "price",
-   "ours": 288.1,
-   "yahoo": 288.1,
-   "ok": true,
-   "second": null,
-   "second_source": null,
-   "stooq": null
-  },
-  {
-   "symbol": "NOVO-B.CO",
-   "field": "change_pct_1d",
-   "ours": 1.64,
-   "yahoo": 1.6405,
-   "ok": true
-  },
-  {
-   "symbol": "NOVO-B.CO",
-   "field": "eps",
-   "ours": 25.87,
-   "yahoo": 25.49,
-   "ok": true
-  },
-  {
-   "symbol": "NOVO-B.CO",
-   "field": "profit_margin",
-   "ours": 0.3392,
-   "yahoo": 0.3392,
-   "ok": true
-  },
-  {
-   "symbol": "NOVO-B.CO",
-   "field": "rsi14",
-   "ours": 64.39,
-   "yahoo": 64.3866,
-   "ok": true
-  },
-  {
-   "symbol": "NOVO-B.CO",
-   "field": "sma50",
-   "ours": 265.33,
-   "yahoo": 265.333,
-   "ok": true
-  },
-  {
-   "symbol": "NOVO-B.CO",
-   "field": "macd_hist",
-   "ours": 1.2381,
-   "yahoo": 1.2381,
-   "ok": true
-  },
-  {
-   "symbol": "BNZL.L",
-   "field": "currency",
-   "ours": "GBp",
-   "yahoo": "GBp",
-   "ok": true
-  },
-  {
-   "symbol": "BNZL.L",
-   "field": "price",
-   "ours": 2962.0,
-   "yahoo": 2962.0,
-   "ok": true,
-   "second": null,
-   "second_source": null,
-   "stooq": null
-  },
-  {
-   "symbol": "BNZL.L",
-   "field": "change_pct_1d",
-   "ours": 0.27,
-   "yahoo": 0.2708,
-   "ok": true
-  },
-  {
-   "symbol": "BNZL.L",
-   "field": "eps",
-   "ours": 1.51,
-   "yahoo": 1.51,
-   "ok": true
-  },
-  {
-   "symbol": "BNZL.L",
-   "field": "profit_margin",
-   "ours": 0.0406,
-   "yahoo": 0.0406,
-   "ok": true
-  },
-  {
-   "symbol": "BNZL.L",
-   "field": "rsi14",
-   "ours": 62.37,
-   "yahoo": 62.3708,
-   "ok": true
-  },
-  {
-   "symbol": "BNZL.L",
-   "field": "sma50",
-   "ours": 2819.18,
-   "yahoo": 2819.1844,
-   "ok": true
-  },
-  {
-   "symbol": "BNZL.L",
-   "field": "macd_hist",
-   "ours": 1.1473,
-   "yahoo": 1.1473,
-   "ok": true
-  },
-  {
-   "symbol": "AMS.MC",
+   "symbol": "SIE.DE",
    "field": "currency",
    "ours": "EUR",
    "yahoo": "EUR",
    "ok": true
   },
   {
-   "symbol": "AMS.MC",
+   "symbol": "SIE.DE",
    "field": "price",
-   "ours": 62.98,
-   "yahoo": 62.98,
+   "ours": 269.25,
+   "yahoo": 269.25,
    "ok": true,
    "second": null,
    "second_source": null,
    "stooq": null
   },
   {
-   "symbol": "AMS.MC",
+   "symbol": "SIE.DE",
    "field": "change_pct_1d",
-   "ours": 0.13,
-   "yahoo": 0.1272,
+   "ours": 3.18,
+   "yahoo": 3.1807,
    "ok": true
   },
   {
-   "symbol": "AMS.MC",
+   "symbol": "SIE.DE",
    "field": "eps",
-   "ours": 3.11,
-   "yahoo": 3.11,
+   "ours": 10.73,
+   "yahoo": 10.73,
    "ok": true
   },
   {
-   "symbol": "AMS.MC",
+   "symbol": "SIE.DE",
    "field": "profit_margin",
-   "ours": 0.1986,
-   "yahoo": 0.1986,
+   "ours": 0.1018,
+   "yahoo": 0.1018,
    "ok": true
   },
   {
-   "symbol": "AMS.MC",
+   "symbol": "SIE.DE",
    "field": "rsi14",
-   "ours": 65.42,
-   "yahoo": 65.425,
+   "ours": 54.19,
+   "yahoo": 54.1879,
    "ok": true
   },
   {
-   "symbol": "AMS.MC",
+   "symbol": "SIE.DE",
    "field": "sma50",
-   "ours": 57.57,
-   "yahoo": 57.574,
+   "ours": 268.12,
+   "yahoo": 268.124,
    "ok": true
   },
   {
-   "symbol": "AMS.MC",
+   "symbol": "SIE.DE",
    "field": "macd_hist",
-   "ours": -0.0354,
-   "yahoo": -0.0354,
+   "ours": 0.3803,
+   "yahoo": 0.3803,
+   "ok": true
+  },
+  {
+   "symbol": "CTEC.L",
+   "field": "currency",
+   "ours": "GBp",
+   "yahoo": "GBp",
+   "ok": true
+  },
+  {
+   "symbol": "CTEC.L",
+   "field": "price",
+   "ours": 279.0,
+   "yahoo": 279.0,
+   "ok": true,
+   "second": null,
+   "second_source": null,
+   "stooq": null
+  },
+  {
+   "symbol": "CTEC.L",
+   "field": "change_pct_1d",
+   "ours": -0.14,
+   "yahoo": -0.1432,
+   "ok": true
+  },
+  {
+   "symbol": "CTEC.L",
+   "field": "eps",
+   "ours": 0.05,
+   "yahoo": 0.05,
+   "ok": true
+  },
+  {
+   "symbol": "CTEC.L",
+   "field": "profit_margin",
+   "ours": 0.0498,
+   "yahoo": 0.0498,
+   "ok": true
+  },
+  {
+   "symbol": "CTEC.L",
+   "field": "rsi14",
+   "ours": 71.36,
+   "yahoo": 71.3579,
+   "ok": true
+  },
+  {
+   "symbol": "CTEC.L",
+   "field": "sma50",
+   "ours": 245.12,
+   "yahoo": 245.124,
+   "ok": true
+  },
+  {
+   "symbol": "CTEC.L",
+   "field": "macd_hist",
+   "ours": 0.4417,
+   "yahoo": 0.4417,
+   "ok": true
+  },
+  {
+   "symbol": "GL9.IR",
+   "field": "currency",
+   "ours": "EUR",
+   "yahoo": "EUR",
+   "ok": true
+  },
+  {
+   "symbol": "GL9.IR",
+   "field": "price",
+   "ours": 18.03,
+   "yahoo": 18.03,
+   "ok": true,
+   "second": null,
+   "second_source": null,
+   "stooq": null
+  },
+  {
+   "symbol": "GL9.IR",
+   "field": "change_pct_1d",
+   "ours": 2.68,
+   "yahoo": 2.6765,
+   "ok": true
+  },
+  {
+   "symbol": "GL9.IR",
+   "field": "eps",
+   "ours": 0.83,
+   "yahoo": 0.83,
+   "ok": true
+  },
+  {
+   "symbol": "GL9.IR",
+   "field": "profit_margin",
+   "ours": 0.058,
+   "yahoo": 0.058,
+   "ok": true
+  },
+  {
+   "symbol": "GL9.IR",
+   "field": "rsi14",
+   "ours": 42.99,
+   "yahoo": 42.9906,
+   "ok": true
+  },
+  {
+   "symbol": "GL9.IR",
+   "field": "sma50",
+   "ours": 19.49,
+   "yahoo": 19.4886,
+   "ok": true
+  },
+  {
+   "symbol": "GL9.IR",
+   "field": "macd_hist",
+   "ours": -0.0823,
+   "yahoo": -0.0823,
+   "ok": true
+  },
+  {
+   "symbol": "GBF.DE",
+   "field": "currency",
+   "ours": "EUR",
+   "yahoo": "EUR",
+   "ok": true
+  },
+  {
+   "symbol": "GBF.DE",
+   "field": "price",
+   "ours": 57.95,
+   "yahoo": 57.95,
+   "ok": true,
+   "second": null,
+   "second_source": null,
+   "stooq": null
+  },
+  {
+   "symbol": "GBF.DE",
+   "field": "change_pct_1d",
+   "ours": -0.43,
+   "yahoo": -0.4296,
+   "ok": true
+  },
+  {
+   "symbol": "GBF.DE",
+   "field": "eps",
+   "ours": 4.74,
+   "yahoo": 4.78,
+   "ok": true
+  },
+  {
+   "symbol": "GBF.DE",
+   "field": "profit_margin",
+   "ours": 0.0317,
+   "yahoo": 0.0317,
+   "ok": true
+  },
+  {
+   "symbol": "GBF.DE",
+   "field": "rsi14",
+   "ours": 46.61,
+   "yahoo": 46.6063,
+   "ok": true
+  },
+  {
+   "symbol": "GBF.DE",
+   "field": "sma50",
+   "ours": 57.61,
+   "yahoo": 57.608,
+   "ok": true
+  },
+  {
+   "symbol": "GBF.DE",
+   "field": "macd_hist",
+   "ours": -0.0952,
+   "yahoo": -0.0952,
+   "ok": true
+  },
+  {
+   "symbol": "HWDN.L",
+   "field": "currency",
+   "ours": "GBp",
+   "yahoo": "GBp",
+   "ok": true
+  },
+  {
+   "symbol": "HWDN.L",
+   "field": "price",
+   "ours": 786.5,
+   "yahoo": 786.5,
+   "ok": true,
+   "second": null,
+   "second_source": null,
+   "stooq": null
+  },
+  {
+   "symbol": "HWDN.L",
+   "field": "change_pct_1d",
+   "ours": 2.01,
+   "yahoo": 2.0104,
+   "ok": true
+  },
+  {
+   "symbol": "HWDN.L",
+   "field": "eps",
+   "ours": 0.49,
+   "yahoo": 0.49,
+   "ok": true
+  },
+  {
+   "symbol": "HWDN.L",
+   "field": "profit_margin",
+   "ours": 0.1086,
+   "yahoo": 0.1086,
+   "ok": true
+  },
+  {
+   "symbol": "HWDN.L",
+   "field": "rsi14",
+   "ours": 41.39,
+   "yahoo": 41.3881,
+   "ok": true
+  },
+  {
+   "symbol": "HWDN.L",
+   "field": "sma50",
+   "ours": 801.28,
+   "yahoo": 801.276,
+   "ok": true
+  },
+  {
+   "symbol": "HWDN.L",
+   "field": "macd_hist",
+   "ours": -7.3928,
+   "yahoo": -7.3928,
    "ok": true
   }
  ],
  "failures": [
   {
-   "symbol": "ASML.AS",
+   "symbol": "TEP.PA",
    "field": "eps",
-   "ours": 34.98,
-   "yahoo": 32.12,
-   "reason": "Abweichung 8.9 %"
-  },
-  {
-   "symbol": "DOV",
-   "field": "eps",
-   "ours": 8.57,
-   "yahoo": 8.83,
-   "reason": "Abweichung 2.9 %"
-  },
-  {
-   "symbol": "PEAN.SW",
-   "field": "price",
-   "ours": 4.79,
-   "yahoo": 4.725,
-   "reason": "Abweichung 1.4 %"
-  },
-  {
-   "symbol": "PEAN.SW",
-   "field": "change_pct_1d",
-   "ours": 1.48,
-   "yahoo": 0.1059,
-   "reason": "Abweichung 1.37 Prozentpunkte"
-  },
-  {
-   "symbol": "PEAN.SW",
-   "field": "rsi14",
-   "ours": 57.09,
-   "yahoo": 53.8239,
-   "reason": "Abweichung 6.1 %"
+   "ours": 8.49,
+   "yahoo": 7.91,
+   "reason": "Abweichung 7.3 %"
   }
  ]
 }
