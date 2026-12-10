@@ -1,6 +1,4029 @@
 {
- "generated_at": "2026-12-09T06:59:20Z",
+ "generated_at": "2026-12-10T10:38:25Z",
  "changes": [
+  {
+   "d": "2026-12-10",
+   "symbol": "ZURN.SW",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 70,
+   "score_to": 60
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ZTS",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 61,
+   "score_to": 70
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "YPSN.SW",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 72,
+   "score_to": 49
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "XYZ",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 43,
+   "score_to": 35
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "XLS.SW",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 38,
+   "score_to": 58
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "WY",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 50,
+   "score_to": 79
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "WST",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 38,
+   "score_to": 38
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "WQEY.SW",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 69,
+   "score_to": 68
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "WDP.BR",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 82,
+   "score_to": 61
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "WARN.SW",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 32,
+   "score_to": 45
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "VZ",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 80,
+   "score_to": 63
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "VYLR",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 40,
+   "score_to": 69
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "VST",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 51,
+   "score_to": 72
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "VONN.SW",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 26,
+   "score_to": 37
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "VOLV-B.ST",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 82,
+   "score_to": 63
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "VOLV-B.ST",
+   "horizon": "long",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 65,
+   "score_to": 80
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "VOD.L",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 46,
+   "score_to": 55
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "VNA.DE",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 79,
+   "score_to": 64
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "VMC",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 39,
+   "score_to": 65
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "VLTO",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 40,
+   "score_to": 40
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "VLO",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 42,
+   "score_to": 43
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "VK.PA",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 36,
+   "score_to": 53
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "VK.PA",
+   "horizon": "long",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 42,
+   "score_to": 40
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "VILN.SW",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 40,
+   "score_to": 42
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "VIE.PA",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 77,
+   "score_to": 60
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "VICI",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 40,
+   "score_to": 40
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "VBSN.SW",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 62,
+   "score_to": 34
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "VATN.SW",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 31,
+   "score_to": 28
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "VARN.SW",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 86,
+   "score_to": 66
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "UU.L",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 77,
+   "score_to": 50
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "URW.PA",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 77,
+   "score_to": 62
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "URI",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 62,
+   "score_to": 73
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "UPM.HE",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 51,
+   "score_to": 30
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "UNP",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 41,
+   "score_to": 40
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "UNI.MC",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "buy",
+   "score_from": 29,
+   "score_to": 66
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ULVR.L",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 80,
+   "score_to": 63
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "UHRN.SW",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 66,
+   "score_to": 65
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "UBSG.SW",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 28,
+   "score_to": 46
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "TXT",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 38,
+   "score_to": 47
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "TXN",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 27,
+   "score_to": 37
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "TW.L",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 36,
+   "score_to": 27
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "TUI1.DE",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 35,
+   "score_to": 65
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "TTE.PA",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 72,
+   "score_to": 62
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "TRYG.CO",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 78,
+   "score_to": 61
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "TPEIR.AT",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 29,
+   "score_to": 57
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "TLX.DE",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 72,
+   "score_to": 62
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "TKO",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 78,
+   "score_to": 78
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "TKA.DE",
+   "horizon": "long",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 60,
+   "score_to": 43
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "TJX",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 31,
+   "score_to": 42
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "TGS.OL",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 82,
+   "score_to": 63
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "TER",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 36,
+   "score_to": 38
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "TEP.PA",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 51,
+   "score_to": 37
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "TEN.MI",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 62,
+   "score_to": 69
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "TEMN.SW",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 61,
+   "score_to": 28
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "TEL.OL",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 60,
+   "score_to": 39
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "TE.PA",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 61,
+   "score_to": 67
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "TDG",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 68,
+   "score_to": 78
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "TBCG.L",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 68,
+   "score_to": 77
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "SYY",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 65,
+   "score_to": 65
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "SYENS.BR",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 71,
+   "score_to": 62
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "SY1.DE",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 81,
+   "score_to": 62
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "SWTQ.SW",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 64,
+   "score_to": 68
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "SWKS",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 27,
+   "score_to": 38
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "SWEC-B.ST",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 78,
+   "score_to": 63
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "SW.PA",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 78,
+   "score_to": 61
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "SVT.L",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 69,
+   "score_to": 40
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "STT",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 52,
+   "score_to": 29
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "STRN.SW",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 31,
+   "score_to": 45
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "STMN.SW",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 70,
+   "score_to": 51
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "STMMI.MI",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 40,
+   "score_to": 35
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "STLAM.MI",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 38,
+   "score_to": 28
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "STJ.L",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 37,
+   "score_to": 65
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "STGN.SW",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 39,
+   "score_to": 59
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "STERV.HE",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 49,
+   "score_to": 29
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "SSE.L",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 82,
+   "score_to": 61
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "SRE",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 64,
+   "score_to": 81
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "SPIE.PA",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 80,
+   "score_to": 62
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "SPG",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 39,
+   "score_to": 63
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "SOBI.ST",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 63,
+   "score_to": 64
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "SNPS",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 39,
+   "score_to": 73
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "SN.L",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 79,
+   "score_to": 50
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "SLHN.SW",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 77,
+   "score_to": 61
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "SLB",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 40,
+   "score_to": 49
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "SKYD",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 46,
+   "score_to": 46
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "SKF-B.ST",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 29,
+   "score_to": 56
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "SKAN.SW",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 30,
+   "score_to": 40
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "SKA-B.ST",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 80,
+   "score_to": 61
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "SHOP",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 59,
+   "score_to": 82
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "SHL.DE",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 79,
+   "score_to": 50
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "SGRO.L",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 77,
+   "score_to": 62
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "SFPN.SW",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 69,
+   "score_to": 69
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "SECU-B.ST",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 81,
+   "score_to": 42
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "SECT-B.ST",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 59,
+   "score_to": 64
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "SCR.PA",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 85,
+   "score_to": 62
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "SCMN.SW",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 50,
+   "score_to": 29
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "SB1NO.OL",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 50,
+   "score_to": 29
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "SANN.SW",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 44,
+   "score_to": 36
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "SAMPO.HE",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 78,
+   "score_to": 60
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "SALM.OL",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 51,
+   "score_to": 70
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "SAF.PA",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 62,
+   "score_to": 78
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "SAAB-B.ST",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 72,
+   "score_to": 64
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "SAAB-B.ST",
+   "horizon": "long",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 24,
+   "score_to": 68
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "RYA.IR",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 37,
+   "score_to": 58
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "RUI.PA",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 71,
+   "score_to": 68
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "RTO.L",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 79,
+   "score_to": 53
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "RR.L",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 65,
+   "score_to": 70
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ROST",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 29,
+   "score_to": 39
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ROSE.L",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 65,
+   "score_to": 70
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ROR.L",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 49,
+   "score_to": 72
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "RMS.PA",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 39,
+   "score_to": 28
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "RI.PA",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 70,
+   "score_to": 78
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "REL.L",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 82,
+   "score_to": 64
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "RCL",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 67,
+   "score_to": 67
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "RBREW.CO",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 80,
+   "score_to": 63
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "RACE.MI",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 79,
+   "score_to": 62
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "RAA.DE",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 78,
+   "score_to": 62
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "R3NK.DE",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 51,
+   "score_to": 84
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "QQ.L",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 65,
+   "score_to": 80
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "QLT.L",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 69,
+   "score_to": 68
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "QCOM",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 26,
+   "score_to": 37
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "PZU.WA",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 59,
+   "score_to": 22
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "PWR",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 66,
+   "score_to": 69
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "PUM.DE",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 35,
+   "score_to": 36
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "PSPN.SW",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 49,
+   "score_to": 39
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "PSON.L",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 63,
+   "score_to": 30
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "PRY.MI",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 41,
+   "score_to": 38
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "PRU.L",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 62,
+   "score_to": 62
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "PPL",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 41,
+   "score_to": 28
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "PPGNE.SW",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 41,
+   "score_to": 32
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "PPC.AT",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 39,
+   "score_to": 69
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "PNR",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 39,
+   "score_to": 60
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "PNR",
+   "horizon": "long",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 46,
+   "score_to": 46
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "PNN.L",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 80,
+   "score_to": 65
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "PKO.WA",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 40,
+   "score_to": 28
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "PKN.WA",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 50,
+   "score_to": 39
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "PKN.WA",
+   "horizon": "long",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 84,
+   "score_to": 82
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "PHP.L",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 50,
+   "score_to": 40
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "PH",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 61,
+   "score_to": 69
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "PG",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 78,
+   "score_to": 50
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "PFG",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 38,
+   "score_to": 28
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "PEO.WA",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 40,
+   "score_to": 27
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "PEHN.SW",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 62,
+   "score_to": 69
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "PANW",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 73,
+   "score_to": 66
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ORSTED.CO",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 60,
+   "score_to": 70
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ORNBV.HE",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 78,
+   "score_to": 50
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ORK.OL",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 78,
+   "score_to": 62
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ORCL",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 27,
+   "score_to": 37
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ORA.PA",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 79,
+   "score_to": 77
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "OMC",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 80,
+   "score_to": 63
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "OKTA",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 68,
+   "score_to": 70
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "OKE",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 83,
+   "score_to": 65
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "OERL.SW",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 60,
+   "score_to": 40
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ODFL",
+   "horizon": "long",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 71,
+   "score_to": 71
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "NVR",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 27,
+   "score_to": 37
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "NVDA",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 28,
+   "score_to": 38
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "NUE",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 66,
+   "score_to": 64
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "NTRS",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 49,
+   "score_to": 24
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "NRG",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 62,
+   "score_to": 73
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "NREN.SW",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 43,
+   "score_to": 33
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "NOVO-B.CO",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 64,
+   "score_to": 80
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "NOD.OL",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 71,
+   "score_to": 60
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "NN.AS",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 70,
+   "score_to": 61
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "NKE",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 26,
+   "score_to": 36
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "NIBE-B.ST",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 41,
+   "score_to": 40
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "NG.L",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 78,
+   "score_to": 50
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "NEX.PA",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 41,
+   "score_to": 27
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "NESTE.HE",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 47,
+   "score_to": 39
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "NEM",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 44,
+   "score_to": 66
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "NDX1.DE",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 40,
+   "score_to": 63
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "NDA-FI.HE",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 29,
+   "score_to": 38
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "NCLH",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 60,
+   "score_to": 70
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "MTX.DE",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 48,
+   "score_to": 68
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "MTB",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 30,
+   "score_to": 30
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "MT.AS",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 70,
+   "score_to": 59
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "MSFT",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 36,
+   "score_to": 37
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "MSCI",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 70,
+   "score_to": 61
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "MRO.L",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 66,
+   "score_to": 76
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "MRK.DE",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 70,
+   "score_to": 63
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "MPWR",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 37,
+   "score_to": 69
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "MOZN.SW",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 79,
+   "score_to": 61
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "MOWI.OL",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 62,
+   "score_to": 70
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "MOS",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 46,
+   "score_to": 64
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "MOH.AT",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 60,
+   "score_to": 39
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "MNDI.L",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 61,
+   "score_to": 28
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "MMM",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 61,
+   "score_to": 70
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "MLM",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 62,
+   "score_to": 72
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "MKS.L",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 52,
+   "score_to": 27
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "MKC",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 63,
+   "score_to": 64
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "MIL.WA",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 41,
+   "score_to": 25
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "MICC.AS",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 80,
+   "score_to": 62
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "META",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 80,
+   "score_to": 53
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "MEDX.SW",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 40,
+   "score_to": 51
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "MDT",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 37,
+   "score_to": 38
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "MCO",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 68,
+   "score_to": 68
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "MC.PA",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 70,
+   "score_to": 61
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "MBG.DE",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 37,
+   "score_to": 28
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "MAR",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 70,
+   "score_to": 49
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "MAERSK-B.CO",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 74,
+   "score_to": 56
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "MA",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 78,
+   "score_to": 61
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "LYV",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 73,
+   "score_to": 73
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "LYB",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 28,
+   "score_to": 38
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "LUV",
+   "horizon": "long",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 71,
+   "score_to": 71
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "LUND-B.ST",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 49,
+   "score_to": 29
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "LULU",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 24,
+   "score_to": 39
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "LSEG.L",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 65,
+   "score_to": 65
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "LPP.WA",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 83,
+   "score_to": 65
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "LOOMIS.ST",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 82,
+   "score_to": 66
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "LONN.SW",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 76,
+   "score_to": 61
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "LOGN.SW",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 75,
+   "score_to": 62
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "LMT",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 72,
+   "score_to": 63
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "LLBN.SW",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 29,
+   "score_to": 39
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "LISP.SW",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 58,
+   "score_to": 29
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "LII",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 64,
+   "score_to": 82
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "LI.PA",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 77,
+   "score_to": 63
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "LHX",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 39,
+   "score_to": 48
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "LH",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 60,
+   "score_to": 73
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "LEN",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 27,
+   "score_to": 40
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "LEG.DE",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 79,
+   "score_to": 63
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "LATO-B.ST",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 48,
+   "score_to": 38
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "KURN.SW",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 67,
+   "score_to": 27
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "KRZ.IR",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 69,
+   "score_to": 64
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "KRZ.IR",
+   "horizon": "long",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 43,
+   "score_to": 43
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "KRX.IR",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 28,
+   "score_to": 46
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "KOMN.SW",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 58,
+   "score_to": 68
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "KNEBV.HE",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 82,
+   "score_to": 62
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "KMI",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 67,
+   "score_to": 66
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "KLIN.SW",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 51,
+   "score_to": 31
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "KKR",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 38,
+   "score_to": 27
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "KIM",
+   "horizon": "long",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 75,
+   "score_to": 76
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "KEY",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 42,
+   "score_to": 28
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "KESKOB.HE",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 78,
+   "score_to": 63
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "KBCA.BR",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 28,
+   "score_to": 47
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "KARN.SW",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 44,
+   "score_to": 36
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "JMAT.L",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 65,
+   "score_to": 66
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "JFN.SW",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 36,
+   "score_to": 49
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "IVZ",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 63,
+   "score_to": 67
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ISS.CO",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 61,
+   "score_to": 40
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ISN.SW",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 62,
+   "score_to": 79
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "IRM",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 39,
+   "score_to": 49
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "IP.MI",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 61,
+   "score_to": 78
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "INVE-B.ST",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 50,
+   "score_to": 29
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "INRN.SW",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 59,
+   "score_to": 73
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "INCY",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 29,
+   "score_to": 51
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "INCH.L",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 70,
+   "score_to": 73
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "IMI.L",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 71,
+   "score_to": 61
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "IMB.L",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 70,
+   "score_to": 64
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "IHG.L",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 77,
+   "score_to": 61
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "IGG.L",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 54,
+   "score_to": 70
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "IFX.DE",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 38,
+   "score_to": 35
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "IDR.MC",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 73,
+   "score_to": 65
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "IBKR",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 61,
+   "score_to": 62
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "IAG.L",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 69,
+   "score_to": 78
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "HWM",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 65,
+   "score_to": 82
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "HUBN.SW",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 51,
+   "score_to": 67
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "HSX.L",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 84,
+   "score_to": 62
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "HST",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 79,
+   "score_to": 60
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "HRL",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 28,
+   "score_to": 38
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "HPQ",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 69,
+   "score_to": 69
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "HONA",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 62,
+   "score_to": 71
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "HON",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 61,
+   "score_to": 70
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "HOLM-B.ST",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 49,
+   "score_to": 30
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "HOLM-B.ST",
+   "horizon": "long",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 42,
+   "score_to": 43
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "HLT",
+   "horizon": "long",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 71,
+   "score_to": 71
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "HIK.L",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 72,
+   "score_to": 43
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "HEIO.AS",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 77,
+   "score_to": 50
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "HEIA.AS",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 77,
+   "score_to": 50
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "HCA",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 37,
+   "score_to": 47
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "HBAN.SW",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 77,
+   "score_to": 60
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "HBAN",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 29,
+   "score_to": 39
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "HAS",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 58,
+   "score_to": 66
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "HAG.DE",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 66,
+   "score_to": 74
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "GTT.PA",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 84,
+   "score_to": 66
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "GS",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 26,
+   "score_to": 36
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "GRKP.SW",
+   "horizon": "long",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 84,
+   "score_to": 84
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "GPC",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 62,
+   "score_to": 83
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "GNRC",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 69,
+   "score_to": 68
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "GMI.SW",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 40,
+   "score_to": 41
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "GLEN.L",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 34,
+   "score_to": 48
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "GLE.PA",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 80,
+   "score_to": 61
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "GJF.OL",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 80,
+   "score_to": 62
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "GIVN.SW",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 77,
+   "score_to": 60
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "GETI-B.ST",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 78,
+   "score_to": 61
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "GET.PA",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 77,
+   "score_to": 60
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "GEBN.SW",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 49,
+   "score_to": 39
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "GE",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 61,
+   "score_to": 78
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "GAW.L",
+   "horizon": "short",
+   "from": "buy",
+   "to": "avoid",
+   "score_from": 84,
+   "score_to": 28
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "GALE.SW",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 41,
+   "score_to": 30
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "FTON.SW",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 52,
+   "score_to": 40
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "FTK.DE",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 67,
+   "score_to": 68
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "FRES.L",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 53,
+   "score_to": 70
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "FPE3.DE",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 72,
+   "score_to": 42
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "FOXA",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 79,
+   "score_to": 71
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "FOX",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 80,
+   "score_to": 71
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "FME.DE",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 37,
+   "score_to": 40
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "FITB",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 38,
+   "score_to": 25
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "FFIV",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 86,
+   "score_to": 66
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "FDJU.PA",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 81,
+   "score_to": 61
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "FAST",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 39,
+   "score_to": 49
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "F",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 39,
+   "score_to": 28
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "EZJ.L",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 75,
+   "score_to": 48
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "EXPN.L",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 80,
+   "score_to": 66
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "EVRG",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 41,
+   "score_to": 37
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "EVO.ST",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 63,
+   "score_to": 70
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "EVK.DE",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 45,
+   "score_to": 37
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "EUROB.AT",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 63,
+   "score_to": 80
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ETN",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 38,
+   "score_to": 40
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ETE.AT",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 51,
+   "score_to": 68
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ESUN.SW",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 28,
+   "score_to": 51
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ESS",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 51,
+   "score_to": 31
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ERIC-B.ST",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 81,
+   "score_to": 61
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ERF.PA",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 78,
+   "score_to": 61
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "EQT.ST",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 61,
+   "score_to": 28
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "EQIX",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "buy",
+   "score_from": 28,
+   "score_to": 68
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "EPIC.SW",
+   "horizon": "long",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 76,
+   "score_to": 76
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "EOG",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 32,
+   "score_to": 41
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ENT.L",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 79,
+   "score_to": 62
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ENR.DE",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 54,
+   "score_to": 68
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ENGI.PA",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 78,
+   "score_to": 61
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "EN.PA",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 80,
+   "score_to": 61
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "EMSN.SW",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 39,
+   "score_to": 41
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "EMR",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 40,
+   "score_to": 37
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ELV",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 38,
+   "score_to": 36
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ELIS.PA",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 77,
+   "score_to": 49
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ELI.BR",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 70,
+   "score_to": 79
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "EDP.LS",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 77,
+   "score_to": 61
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "EBS.VI",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 28,
+   "score_to": 37
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "EBP.WA",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 39,
+   "score_to": 27
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "DSY.PA",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 53,
+   "score_to": 36
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "DOKA.SW",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 79,
+   "score_to": 61
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "DOCM.SW",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 45,
+   "score_to": 34
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "DLR",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 28,
+   "score_to": 47
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "DLN.L",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 41,
+   "score_to": 39
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "DLG.MI",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 83,
+   "score_to": 49
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "DIM.PA",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 78,
+   "score_to": 63
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "DHL.DE",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 70,
+   "score_to": 60
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "DHER.DE",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 69,
+   "score_to": 69
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "DGX",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 79,
+   "score_to": 62
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "DGE.L",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 80,
+   "score_to": 63
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "DG",
+   "horizon": "long",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 65,
+   "score_to": 65
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "DEMANT.CO",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 65,
+   "score_to": 73
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "DECK",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 27,
+   "score_to": 36
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "DE",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 38,
+   "score_to": 67
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "DCC.L",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 38,
+   "score_to": 50
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "DBK.DE",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 27,
+   "score_to": 54
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "DAE.SW",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 41,
+   "score_to": 30
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "CVNA",
+   "horizon": "long",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 70,
+   "score_to": 71
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "CSX",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 42,
+   "score_to": 28
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "CSGP",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 75,
+   "score_to": 69
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "CSG.AS",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 40,
+   "score_to": 48
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "CS.PA",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 79,
+   "score_to": 60
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "CRWD",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 68,
+   "score_to": 68
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "CRM",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 38,
+   "score_to": 29
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "CRH",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 38,
+   "score_to": 60
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "CRDA.L",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 81,
+   "score_to": 63
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "CPT",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 38,
+   "score_to": 42
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "COV.PA",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 67,
+   "score_to": 69
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "COP",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 45,
+   "score_to": 33
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "COO",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 37,
+   "score_to": 58
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "COF",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 29,
+   "score_to": 29
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "CNA.L",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 74,
+   "score_to": 79
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "CMHC.SW",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 56,
+   "score_to": 67
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "CMG",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 64,
+   "score_to": 85
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "CMCSA",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 77,
+   "score_to": 73
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "CMBN.SW",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 79,
+   "score_to": 51
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "CLX",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 52,
+   "score_to": 70
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "CLNX.MC",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 67,
+   "score_to": 28
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "CLN.SW",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 40,
+   "score_to": 37
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "CI",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 38,
+   "score_to": 37
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "CHRW",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 68,
+   "score_to": 72
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "CFT.SW",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 44,
+   "score_to": 29
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "CDR.WA",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 83,
+   "score_to": 62
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "CCL",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 57,
+   "score_to": 67
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "CCI",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 49,
+   "score_to": 67
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "CCH.L",
+   "horizon": "long",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 65,
+   "score_to": 66
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "CCEP",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 79,
+   "score_to": 62
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "CBRE",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 69,
+   "score_to": 80
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "CAST.ST",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 81,
+   "score_to": 61
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "CABK.MC",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 28,
+   "score_to": 36
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "BXP",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 28,
+   "score_to": 61
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "BSKP.SW",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 40,
+   "score_to": 28
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "BR",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 77,
+   "score_to": 65
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "BOSN.SW",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 39,
+   "score_to": 56
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "BNZL.L",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 71,
+   "score_to": 62
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "BNP.PA",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 69,
+   "score_to": 60
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "BMW.DE",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 60,
+   "score_to": 30
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "BMPS.MI",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 27,
+   "score_to": 48
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "BMED.MI",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 26,
+   "score_to": 46
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "BLND.L",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 42,
+   "score_to": 40
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "BIOV.SW",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 66,
+   "score_to": 66
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "BION.SW",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 65,
+   "score_to": 64
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "BIM.PA",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 41,
+   "score_to": 69
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "BGN.MI",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 27,
+   "score_to": 49
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "BGEO.L",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 36,
+   "score_to": 64
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "BF-B",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 39,
+   "score_to": 38
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "BESI.AS",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 40,
+   "score_to": 26
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "BELA.AT",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 78,
+   "score_to": 64
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "BEI.DE",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 68,
+   "score_to": 29
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "BCVN.SW",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 39,
+   "score_to": 28
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "BBVA.MC",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 28,
+   "score_to": 46
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "BBOX.L",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 59,
+   "score_to": 30
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "BAMNB.AS",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 71,
+   "score_to": 61
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "BAC",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 34,
+   "score_to": 27
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "BA.L",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 73,
+   "score_to": 65
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "AYV.PA",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 79,
+   "score_to": 62
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "AXP",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 29,
+   "score_to": 39
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "AXFO.ST",
+   "horizon": "long",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 43,
+   "score_to": 44
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "AVGO",
+   "horizon": "long",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 81,
+   "score_to": 80
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "AV.L",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 71,
+   "score_to": 51
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ARYN.SW",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 49,
+   "score_to": 68
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "APP",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 75,
+   "score_to": 74
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "APGN.SW",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 41,
+   "score_to": 68
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ANDR.VI",
+   "horizon": "long",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 71,
+   "score_to": 72
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "AMUN.PA",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 78,
+   "score_to": 60
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "AMT",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 69,
+   "score_to": 69
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "AMP",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 29,
+   "score_to": 29
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "AMD",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 25,
+   "score_to": 44
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "AM.PA",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 70,
+   "score_to": 79
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ALSYDB.CO",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 38,
+   "score_to": 26
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ALPHA.AT",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 39,
+   "score_to": 66
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ALO.PA",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 46,
+   "score_to": 38
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ALNY",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 68,
+   "score_to": 67
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ALLN.SW",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 54,
+   "score_to": 30
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ALLE",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 36,
+   "score_to": 40
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ALE.WA",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 81,
+   "score_to": 54
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "AKZA.AS",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 69,
+   "score_to": 62
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "AKER.OL",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 42,
+   "score_to": 40
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "AKE.PA",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 68,
+   "score_to": 66
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "AKE.PA",
+   "horizon": "long",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 24,
+   "score_to": 56
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "AI.PA",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 67,
+   "score_to": 40
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ADYEN.AS",
+   "horizon": "long",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 81,
+   "score_to": 81
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ADXN.SW",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 49,
+   "score_to": 33
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ADM.L",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 79,
+   "score_to": 62
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ADEN.SW",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 75,
+   "score_to": 58
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ADBE",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 38,
+   "score_to": 25
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ACS.MC",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 38,
+   "score_to": 55
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ACP.WA",
+   "horizon": "short",
+   "from": "buy",
+   "to": "hold",
+   "score_from": 87,
+   "score_to": 62
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ACKB.BR",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 29,
+   "score_to": 45
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "AC.PA",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 48,
+   "score_to": 66
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ABNB",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 66,
+   "score_to": 78
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ABI.BR",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 49,
+   "score_to": 38
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ABF.L",
+   "horizon": "short",
+   "from": "hold",
+   "to": "avoid",
+   "score_from": 51,
+   "score_to": 30
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "ABDN.L",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 63,
+   "score_to": 63
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "AAK.ST",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 58,
+   "score_to": 69
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "AAF.L",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 58,
+   "score_to": 78
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "A5G.IR",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 29,
+   "score_to": 37
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "A2A.MI",
+   "horizon": "short",
+   "from": "avoid",
+   "to": "hold",
+   "score_from": 36,
+   "score_to": 41
+  },
+  {
+   "d": "2026-12-10",
+   "symbol": "A",
+   "horizon": "short",
+   "from": "hold",
+   "to": "buy",
+   "score_from": 62,
+   "score_to": 63
+  },
   {
    "d": "2026-12-08",
    "symbol": "ZUBN.SW",
@@ -66411,2508 +70434,6 @@
    "to": "buy",
    "score_from": 39,
    "score_to": 81
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "ZURN.SW",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 67,
-   "score_to": 66
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "WTW",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 67,
-   "score_to": 68
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "WQEY.SW",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 29,
-   "score_to": 29
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "WM",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 68,
-   "score_to": 67
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "WKBN.SW",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 42,
-   "score_to": 41
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "WEIR.L",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 31,
-   "score_to": 31
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "WAB",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 42,
-   "score_to": 81
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "VRT",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 27,
-   "score_to": 35
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "VRSK",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 67,
-   "score_to": 68
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "VPK.AS",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 43,
-   "score_to": 43
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "VLTO",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 69,
-   "score_to": 68
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "VEND.OL",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 68,
-   "score_to": 68
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "VACN.SW",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 29,
-   "score_to": 38
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "USB",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 65,
-   "score_to": 73
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "URW.PA",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 74,
-   "score_to": 74
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "UPS",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 67,
-   "score_to": 66
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "ULTA",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 67,
-   "score_to": 82
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "UHS",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 75,
-   "score_to": 75
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "UCB.BR",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 71,
-   "score_to": 71
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "UBER",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 58,
-   "score_to": 68
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "TYL",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 65,
-   "score_to": 65
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "TXT",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 68,
-   "score_to": 67
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "TTWO",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 77,
-   "score_to": 58
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "TSLA",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 28,
-   "score_to": 52
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "TSCO",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 64,
-   "score_to": 82
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "TROW",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 63,
-   "score_to": 73
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "TRGP",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 26,
-   "score_to": 33
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "TPRO.MI",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 29,
-   "score_to": 29
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "TPEIR.AT",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 43,
-   "score_to": 43
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "TMO",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 65,
-   "score_to": 83
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "TGT",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 64,
-   "score_to": 83
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "TFC",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 67,
-   "score_to": 66
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "TER",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 28,
-   "score_to": 38
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "TECH",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 68,
-   "score_to": 77
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "TDG",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 66,
-   "score_to": 87
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "SYF",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 44,
-   "score_to": 32
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "SWK",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 63,
-   "score_to": 71
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "SWED-A.ST",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 69,
-   "score_to": 69
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "STZ",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 66,
-   "score_to": 83
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "STX",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 28,
-   "score_to": 38
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "STT",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 41,
-   "score_to": 59
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "STRN.SW",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 34,
-   "score_to": 34
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "STE",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 68,
-   "score_to": 80
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "SSE.L",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 73,
-   "score_to": 73
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "SQN.SW",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 43,
-   "score_to": 41
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "SPCX",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 36,
-   "score_to": 34
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "SOF.BR",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 68,
-   "score_to": 68
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "SNA",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 61,
-   "score_to": 79
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "SMG.SW",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 68,
-   "score_to": 68
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "SJM",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 68,
-   "score_to": 75
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "SIKA.SW",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 66,
-   "score_to": 84
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "SENS.SW",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 27,
-   "score_to": 40
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "SDZ.SW",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 74,
-   "score_to": 73
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "SDLF.L",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 68,
-   "score_to": 68
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "SCT.L",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 29,
-   "score_to": 29
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "SBRY.L",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 73,
-   "score_to": 73
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "SBMO.AS",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 28,
-   "score_to": 28
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "SAVE.ST",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 69,
-   "score_to": 69
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "SAAB-B.ST",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 34,
-   "score_to": 34
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "RWE.DE",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 50,
-   "score_to": 50
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "RVTY",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 42,
-   "score_to": 63
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "RSGN.SW",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 67,
-   "score_to": 86
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "ROP",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 64,
-   "score_to": 65
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "RL",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 39,
-   "score_to": 65
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "RJF",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 54,
-   "score_to": 73
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "RI.PA",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 74,
-   "score_to": 74
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "RF",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 56,
-   "score_to": 73
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "REHN.SW",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 42,
-   "score_to": 60
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "RCL",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 66,
-   "score_to": 82
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "QQ.L",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 69,
-   "score_to": 69
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "Q",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 36,
-   "score_to": 80
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "PYPL",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 64,
-   "score_to": 72
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "PSN.L",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 75,
-   "score_to": 75
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "PRX.AS",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 70,
-   "score_to": 70
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "PPC.AT",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 54,
-   "score_to": 54
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "PNDORA.CO",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 75,
-   "score_to": 75
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "PNC",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 56,
-   "score_to": 73
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "PMN.SW",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 38,
-   "score_to": 85
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "PLD",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 42,
-   "score_to": 59
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "PKO.WA",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 43,
-   "score_to": 43
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "PHP.L",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 80,
-   "score_to": 80
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "PH",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 48,
-   "score_to": 70
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "PG",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 66,
-   "score_to": 82
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "PFG",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 55,
-   "score_to": 74
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "PEO.WA",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 43,
-   "score_to": 43
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "PEG",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 62,
-   "score_to": 81
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "PDD",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 70,
-   "score_to": 52
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "PCG",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 42,
-   "score_to": 63
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "PANW",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 28,
-   "score_to": 36
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "ORCL",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 27,
-   "score_to": 35
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "OMC",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 66,
-   "score_to": 82
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "ODFL",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 29,
-   "score_to": 39
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "NVDA",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 33,
-   "score_to": 25
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "NTRS",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 54,
-   "score_to": 72
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "NTGY.MC",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 52,
-   "score_to": 52
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "NREN.SW",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 61,
-   "score_to": 53
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "NOD.OL",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 30,
-   "score_to": 30
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "NFLX",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 38,
-   "score_to": 45
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "NDSN",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 30,
-   "score_to": 50
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "MTO.L",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 33,
-   "score_to": 33
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "MTG.SW",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 71,
-   "score_to": 63
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "MSFT",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 40,
-   "score_to": 70
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "MSCI",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 67,
-   "score_to": 66
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "MS",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 41,
-   "score_to": 60
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "MRO.L",
-   "horizon": "long",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 48,
-   "score_to": 47
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "MPWR",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "buy",
-   "score_from": 25,
-   "score_to": 85
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "MMM",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 67,
-   "score_to": 66
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "MLM",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 69,
-   "score_to": 69
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "MCO",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 67,
-   "score_to": 67
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "MCK",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 73,
-   "score_to": 64
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "MCHP",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 25,
-   "score_to": 32
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "MCHN.SW",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 37,
-   "score_to": 58
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "MA",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 67,
-   "score_to": 66
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "LVS",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 74,
-   "score_to": 67
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "LUV",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 66,
-   "score_to": 75
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "LULU",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 67,
-   "score_to": 76
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "LOW",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 65,
-   "score_to": 81
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "LEHN.SW",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 28,
-   "score_to": 36
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "LDO.MI",
-   "horizon": "long",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 70,
-   "score_to": 75
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "LAGR-B.ST",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 32,
-   "score_to": 32
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "L",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 44,
-   "score_to": 43
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "KOMN.SW",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 35,
-   "score_to": 35
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "KOG.OL",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 69,
-   "score_to": 69
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "KMB",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 58,
-   "score_to": 79
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "KHC",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 69,
-   "score_to": 68
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "KEY",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 56,
-   "score_to": 74
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "KDP",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 67,
-   "score_to": 75
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "JPM",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 43,
-   "score_to": 72
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "JMT.LS",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 74,
-   "score_to": 74
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "JCI",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 27,
-   "score_to": 36
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "IVZ",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 28,
-   "score_to": 60
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "ISN.SW",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 53,
-   "score_to": 53
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "IR",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 63,
-   "score_to": 82
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "IP",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 68,
-   "score_to": 77
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "INRN.SW",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 69,
-   "score_to": 69
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "INFRAC.SW",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 66,
-   "score_to": 82
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "INCY",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 66,
-   "score_to": 76
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "IFCN.SW",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 29,
-   "score_to": 29
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "IDXX",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 65,
-   "score_to": 80
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "IDIA.SW",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 43,
-   "score_to": 28
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "IAG.L",
-   "horizon": "long",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 44,
-   "score_to": 49
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "HUM",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 72,
-   "score_to": 55
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "HUBN.SW",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 27,
-   "score_to": 46
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "HSY",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 88,
-   "score_to": 66
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "HSIC",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 62,
-   "score_to": 82
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "HPQ",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 30,
-   "score_to": 30
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "HON",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 66,
-   "score_to": 84
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "HOLN.SW",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 65,
-   "score_to": 72
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "HO.PA",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 35,
-   "score_to": 35
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "HII",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 69,
-   "score_to": 68
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "HBLN.SW",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 42,
-   "score_to": 70
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "HBAN.SW",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 67,
-   "score_to": 66
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "HBAN",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 44,
-   "score_to": 72
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "HAG.DE",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 35,
-   "score_to": 35
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "GWW",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 66,
-   "score_to": 70
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "GURN.SW",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 84,
-   "score_to": 66
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "GSK.L",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 75,
-   "score_to": 75
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "GOOGL",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 39,
-   "score_to": 38
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "GOOG",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 39,
-   "score_to": 38
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "GNRC",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 27,
-   "score_to": 35
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "GMI.SW",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 42,
-   "score_to": 71
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "GLKBN.SW",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 60,
-   "score_to": 72
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "GL",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 31,
-   "score_to": 49
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "GFC.PA",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 75,
-   "score_to": 75
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "GEBN.SW",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 68,
-   "score_to": 66
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "GD",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 68,
-   "score_to": 66
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "GAW.L",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 51,
-   "score_to": 51
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "GAM.SW",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 35,
-   "score_to": 54
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "FTV",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 66,
-   "score_to": 65
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "FSLR",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 83,
-   "score_to": 63
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "FRO.OL",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 28,
-   "score_to": 28
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "FOXA",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 63,
-   "score_to": 75
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "FOX",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 63,
-   "score_to": 75
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "FNTN.DE",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 73,
-   "score_to": 73
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "FME.DE",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 75,
-   "score_to": 75
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "FLS.CO",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 32,
-   "score_to": 32
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "FITB",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 66,
-   "score_to": 74
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "FISV",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 78,
-   "score_to": 70
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "FIS",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 29,
-   "score_to": 26
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "FHZN.SW",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 66,
-   "score_to": 82
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "FERG",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 63,
-   "score_to": 86
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "FER",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 65,
-   "score_to": 80
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "FDS",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 68,
-   "score_to": 58
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "FAST",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 64,
-   "score_to": 80
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "EXPN.L",
-   "horizon": "long",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 73,
-   "score_to": 73
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "EXPD",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 32,
-   "score_to": 31
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "EVE.SW",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 75,
-   "score_to": 68
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "ETN",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 27,
-   "score_to": 36
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "ESSITY-B.ST",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 72,
-   "score_to": 72
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "ERIE",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 67,
-   "score_to": 67
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "EQT.ST",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 68,
-   "score_to": 68
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "EQIX",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 51,
-   "score_to": 80
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "EOG",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 37,
-   "score_to": 46
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "EMSN.SW",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 50,
-   "score_to": 31
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "ELV",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 43,
-   "score_to": 41
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "EL.PA",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 72,
-   "score_to": 72
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "EL",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 67,
-   "score_to": 84
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "EG",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 68,
-   "score_to": 67
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "DVN",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 25,
-   "score_to": 33
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "DTE",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 65,
-   "score_to": 82
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "DSY.PA",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 65,
-   "score_to": 65
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "DOKA.SW",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 67,
-   "score_to": 55
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "DOCM.SW",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 52,
-   "score_to": 82
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "DLTR",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 69,
-   "score_to": 68
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "DLR",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 42,
-   "score_to": 70
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "DLG.MI",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 74,
-   "score_to": 74
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "DIS",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 64,
-   "score_to": 82
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "DGX",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 66,
-   "score_to": 82
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "DECK",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 64,
-   "score_to": 82
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "DD",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 67,
-   "score_to": 81
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "CVS",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 46,
-   "score_to": 41
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "CTAS",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 68,
-   "score_to": 56
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "CRM",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 30,
-   "score_to": 29
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "CRH",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 67,
-   "score_to": 66
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "COST",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 66,
-   "score_to": 82
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "COO",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 68,
-   "score_to": 75
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "CON.DE",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 70,
-   "score_to": 70
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "COF",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 44,
-   "score_to": 28
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "CNTL.SW",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 53,
-   "score_to": 81
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "CMG",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 66,
-   "score_to": 83
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "CMBN.SW",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 42,
-   "score_to": 42
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "CLTN.SW",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 72,
-   "score_to": 65
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "CI",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 41,
-   "score_to": 45
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "CHRW",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 27,
-   "score_to": 37
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "CEG",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 39,
-   "score_to": 69
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "CDW",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 58,
-   "score_to": 67
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "CCEP",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 67,
-   "score_to": 84
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "CBOE",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 75,
-   "score_to": 66
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "CASY",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 74,
-   "score_to": 74
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "C",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 39,
-   "score_to": 46
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "BXP",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 67,
-   "score_to": 84
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "BX",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 66,
-   "score_to": 75
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "BTRW.L",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 76,
-   "score_to": 76
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "BSX",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 32,
-   "score_to": 51
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "BRKN.SW",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 65,
-   "score_to": 73
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "BRBY.L",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 74,
-   "score_to": 74
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "BPE.MI",
-   "horizon": "long",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 93,
-   "score_to": 84
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "BNY",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 55,
-   "score_to": 74
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "BMAG.SW",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 54,
-   "score_to": 52
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "BLK",
-   "horizon": "long",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 84,
-   "score_to": 84
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "BKW.SW",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 72,
-   "score_to": 72
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "BIIB",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 57,
-   "score_to": 75
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "BGN.MI",
-   "horizon": "long",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 85,
-   "score_to": 85
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "BG",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 54,
-   "score_to": 49
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "BEIJ-B.ST",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 68,
-   "score_to": 68
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "BEAN.SW",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 29,
-   "score_to": 38
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "BE",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 27,
-   "score_to": 36
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "BCJ.SW",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 39,
-   "score_to": 60
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "BC8.DE",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 30,
-   "score_to": 30
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "BBY",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 68,
-   "score_to": 83
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "BAX",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 74,
-   "score_to": 73
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "BAER.SW",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 41,
-   "score_to": 59
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "BAC",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 40,
-   "score_to": 46
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "BA.L",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 31,
-   "score_to": 31
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "AZA.ST",
-   "horizon": "long",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 85,
-   "score_to": 84
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "AV.L",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 67,
-   "score_to": 67
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "ASML",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 28,
-   "score_to": 36
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "ARES",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 66,
-   "score_to": 82
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "APO",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 51,
-   "score_to": 71
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "APH",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 26,
-   "score_to": 46
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "AOS",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 67,
-   "score_to": 67
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "AMZN",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 69,
-   "score_to": 79
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "AMP",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 53,
-   "score_to": 72
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "AME",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 28,
-   "score_to": 43
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "AKAM",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 41,
-   "score_to": 24
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "AIZ",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 64,
-   "score_to": 79
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "AES",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 60,
-   "score_to": 48
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "AEP",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 44,
-   "score_to": 63
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "ADM.L",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 67,
-   "score_to": 67
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "AD.AS",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 72,
-   "score_to": 72
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "ACS.MC",
-   "horizon": "short",
-   "from": "hold",
-   "to": "avoid",
-   "score_from": 35,
-   "score_to": 35
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "ACN",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 66,
-   "score_to": 56
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "ACLN.SW",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 27,
-   "score_to": 61
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "ACGL",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 67,
-   "score_to": 67
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "ABI.BR",
-   "horizon": "short",
-   "from": "buy",
-   "to": "hold",
-   "score_from": 75,
-   "score_to": 75
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "ABBN.SW",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 25,
-   "score_to": 36
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "AAPL",
-   "horizon": "short",
-   "from": "hold",
-   "to": "buy",
-   "score_from": 42,
-   "score_to": 71
-  },
-  {
-   "d": "2026-11-09",
-   "symbol": "AAL.L",
-   "horizon": "short",
-   "from": "avoid",
-   "to": "hold",
-   "score_from": 35,
-   "score_to": 35
   }
  ]
 }
