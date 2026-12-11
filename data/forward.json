@@ -1,6 +1,6 @@
 {
  "start_date": "2026-11-06",
- "updated_at": "2026-12-10T10:38:25Z",
+ "updated_at": "2026-12-11T11:44:34Z",
  "fee_pct": 0.1,
  "rules": "Jeden Montag: Top 10 nach Score mit Signal Kaufen, gleich gewichtet. 0.1 % Gebühr pro Kauf und Verkauf.",
  "portfolios": {
@@ -12,70 +12,70 @@
      "shares": 0.110481,
      "entry_price": 87.14,
      "entry_date": "2026-11-23",
-     "last_price": 89.12
+     "last_price": 87.46
     },
     {
      "symbol": "FNTN.DE",
      "shares": 0.39072,
      "entry_price": 24.64,
      "entry_date": "2026-11-23",
-     "last_price": 26.32
+     "last_price": 26.5
     },
     {
      "symbol": "TGT",
      "shares": 0.057241,
      "entry_price": 168.19,
      "entry_date": "2026-11-23",
-     "last_price": 171.77
+     "last_price": 164.99
     },
     {
      "symbol": "UHR.SW",
      "shares": 0.049371,
      "entry_price": 195.0,
      "entry_date": "2026-11-23",
-     "last_price": 218.8
+     "last_price": 217.4
     },
     {
      "symbol": "GEKTERNA.AT",
      "shares": 0.219202,
      "entry_price": 43.92,
      "entry_date": "2026-11-23",
-     "last_price": 44.9
+     "last_price": 44.26
     },
     {
      "symbol": "PCG",
      "shares": 0.68376,
      "entry_price": 14.08,
      "entry_date": "2026-11-23",
-     "last_price": 14.33
+     "last_price": 14.0
     },
     {
      "symbol": "OFN.SW",
      "shares": 0.066395,
      "entry_price": 145.0,
      "entry_date": "2026-11-23",
-     "last_price": 145.0
+     "last_price": 142.5
     },
     {
      "symbol": "RTO.L",
      "shares": 0.026218,
      "entry_price": 367.2,
      "entry_date": "2026-11-23",
-     "last_price": 380.0
+     "last_price": 376.6
     },
     {
      "symbol": "ORLY",
      "shares": 0.102834,
      "entry_price": 93.62,
      "entry_date": "2026-11-23",
-     "last_price": 91.14
+     "last_price": 90.95
     },
     {
      "symbol": "BELL.SW",
      "shares": 0.03599,
      "entry_price": 267.5,
      "entry_date": "2026-11-23",
-     "last_price": 259.5
+     "last_price": 262.5
     }
    ],
    "cash": -0.0,
@@ -167,6 +167,10 @@
     {
      "d": "2026-12-10",
      "v": 98.7067
+    },
+    {
+     "d": "2026-12-11",
+     "v": 97.6038
     }
    ]
   },
@@ -178,70 +182,70 @@
      "shares": 0.085715,
      "entry_price": 109.9,
      "entry_date": "2026-11-23",
-     "last_price": 113.04
+     "last_price": 117.5
     },
     {
      "symbol": "BAER.SW",
      "shares": 0.146685,
      "entry_price": 64.22,
      "entry_date": "2026-11-23",
-     "last_price": 61.4
+     "last_price": 59.6
     },
     {
      "symbol": "ABN.AS",
      "shares": 0.242724,
      "entry_price": 38.81,
      "entry_date": "2026-11-23",
-     "last_price": 38.99
+     "last_price": 37.22
     },
     {
      "symbol": "RDDT",
      "shares": 0.10613,
      "entry_price": 88.76,
      "entry_date": "2026-11-23",
-     "last_price": 96.29
+     "last_price": 93.52
     },
     {
      "symbol": "WDC",
      "shares": 0.031691,
      "entry_price": 297.25,
      "entry_date": "2026-11-23",
-     "last_price": 315.12
+     "last_price": 296.74
     },
     {
      "symbol": "MU",
      "shares": 0.013311,
      "entry_price": 707.7,
      "entry_date": "2026-11-23",
-     "last_price": 739.08
+     "last_price": 709.77
     },
     {
      "symbol": "BIRG.IR",
      "shares": 0.515324,
      "entry_price": 18.28,
      "entry_date": "2026-11-23",
-     "last_price": 18.45
+     "last_price": 17.8
     },
     {
      "symbol": "BBVA.MC",
      "shares": 0.431522,
      "entry_price": 21.83,
      "entry_date": "2026-11-23",
-     "last_price": 22.03
+     "last_price": 21.21
     },
     {
      "symbol": "ALPHA.AT",
      "shares": 2.185642,
      "entry_price": 4.31,
      "entry_date": "2026-11-23",
-     "last_price": 4.47
+     "last_price": 4.33
     },
     {
      "symbol": "OXY",
      "shares": 0.17875,
      "entry_price": 52.7,
      "entry_date": "2026-11-23",
-     "last_price": 54.4
+     "last_price": 52.58
     }
    ],
    "cash": -0.0,
@@ -333,6 +337,10 @@
     {
      "d": "2026-12-10",
      "v": 96.7111
+    },
+    {
+     "d": "2026-12-11",
+     "v": 93.813
     }
    ]
   },
@@ -427,6 +435,10 @@
     {
      "d": "2026-12-10",
      "v": 98.3897
+    },
+    {
+     "d": "2026-12-11",
+     "v": 95.5226
     }
    ]
   },
@@ -521,6 +533,10 @@
     {
      "d": "2026-12-10",
      "v": 101.423
+    },
+    {
+     "d": "2026-12-11",
+     "v": 99.9384
     }
    ]
   },
@@ -615,6 +631,10 @@
     {
      "d": "2026-12-10",
      "v": 100.0003
+    },
+    {
+     "d": "2026-12-11",
+     "v": 97.4086
     }
    ]
   }
