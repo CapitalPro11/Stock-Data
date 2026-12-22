@@ -1,6 +1,6 @@
 {
  "start_date": "2026-11-06",
- "updated_at": "2026-12-16T09:56:49Z",
+ "updated_at": "2026-12-22T03:26:01Z",
  "fee_pct": 0.1,
  "rules": "Jeden Montag: Top 10 nach Score mit Signal Kaufen, gleich gewichtet. 0.1 % Gebühr pro Kauf und Verkauf.",
  "portfolios": {
@@ -8,77 +8,77 @@
    "label": "Kurzfrist Top 10",
    "holdings": [
     {
-     "symbol": "PDD",
-     "shares": 0.110481,
-     "entry_price": 87.14,
-     "entry_date": "2026-11-23",
-     "last_price": 86.08
+     "symbol": "RKLB",
+     "shares": 0.157994,
+     "entry_price": 61.12,
+     "entry_date": "2026-12-21",
+     "last_price": 61.12
     },
     {
-     "symbol": "FNTN.DE",
-     "shares": 0.39072,
-     "entry_price": 24.64,
-     "entry_date": "2026-11-23",
-     "last_price": 26.92
+     "symbol": "IFX.DE",
+     "shares": 0.193132,
+     "entry_price": 50.0,
+     "entry_date": "2026-12-21",
+     "last_price": 50.0
     },
     {
-     "symbol": "TGT",
-     "shares": 0.057241,
-     "entry_price": 168.19,
-     "entry_date": "2026-11-23",
-     "last_price": 162.87
+     "symbol": "INF.L",
+     "shares": 0.010649,
+     "entry_price": 906.8,
+     "entry_date": "2026-12-21",
+     "last_price": 906.8
     },
     {
-     "symbol": "UHR.SW",
-     "shares": 0.049371,
-     "entry_price": 195.0,
-     "entry_date": "2026-11-23",
-     "last_price": 211.3
+     "symbol": "KCR.HE",
+     "shares": 0.326457,
+     "entry_price": 29.58,
+     "entry_date": "2026-12-21",
+     "last_price": 29.58
     },
     {
-     "symbol": "GEKTERNA.AT",
-     "shares": 0.219202,
-     "entry_price": 43.92,
-     "entry_date": "2026-11-23",
-     "last_price": 40.48
+     "symbol": "LAND.SW",
+     "shares": 0.160943,
+     "entry_price": 60.0,
+     "entry_date": "2026-12-21",
+     "last_price": 60.0
     },
     {
-     "symbol": "PCG",
-     "shares": 0.68376,
-     "entry_price": 14.08,
-     "entry_date": "2026-11-23",
-     "last_price": 14.43
+     "symbol": "UNI.MI",
+     "shares": 0.351789,
+     "entry_price": 27.45,
+     "entry_date": "2026-12-21",
+     "last_price": 27.45
     },
     {
-     "symbol": "OFN.SW",
-     "shares": 0.066395,
-     "entry_price": 145.0,
-     "entry_date": "2026-11-23",
-     "last_price": 145.5
+     "symbol": "DPLM.L",
+     "shares": 0.001295,
+     "entry_price": 7455.0,
+     "entry_date": "2026-12-21",
+     "last_price": 7455.0
     },
     {
-     "symbol": "RTO.L",
-     "shares": 0.026218,
-     "entry_price": 367.2,
-     "entry_date": "2026-11-23",
-     "last_price": 368.08
+     "symbol": "LAGR-B.ST",
+     "shares": 0.040236,
+     "entry_price": 240.0,
+     "entry_date": "2026-12-21",
+     "last_price": 240.0
     },
     {
-     "symbol": "ORLY",
-     "shares": 0.102834,
-     "entry_price": 93.62,
-     "entry_date": "2026-11-23",
-     "last_price": 89.97
+     "symbol": "SRP.L",
+     "shares": 0.032958,
+     "entry_price": 293.0,
+     "entry_date": "2026-12-21",
+     "last_price": 293.0
     },
     {
-     "symbol": "BELL.SW",
-     "shares": 0.03599,
-     "entry_price": 267.5,
-     "entry_date": "2026-11-23",
-     "last_price": 261.0
+     "symbol": "CCC.L",
+     "shares": 0.001943,
+     "entry_price": 4970.0,
+     "entry_date": "2026-12-21",
+     "last_price": 4970.0
     }
    ],
-   "cash": -0.0,
+   "cash": 0.0,
    "history": [
     {
      "d": "2026-11-06",
@@ -179,6 +179,10 @@
     {
      "d": "2026-12-16",
      "v": 96.4794
+    },
+    {
+     "d": "2026-12-21",
+     "v": 96.5638
     }
    ]
   },
@@ -187,73 +191,73 @@
    "holdings": [
     {
      "symbol": "XTB.WA",
-     "shares": 0.085715,
-     "entry_price": 109.9,
-     "entry_date": "2026-11-23",
-     "last_price": 114.6
-    },
-    {
-     "symbol": "BAER.SW",
-     "shares": 0.146685,
-     "entry_price": 64.22,
-     "entry_date": "2026-11-23",
-     "last_price": 59.04
+     "shares": 0.086727,
+     "entry_price": 113.12,
+     "entry_date": "2026-12-21",
+     "last_price": 113.12
     },
     {
      "symbol": "ABN.AS",
-     "shares": 0.242724,
-     "entry_price": 38.81,
-     "entry_date": "2026-11-23",
-     "last_price": 36.03
+     "shares": 0.265079,
+     "entry_price": 37.01,
+     "entry_date": "2026-12-21",
+     "last_price": 37.01
     },
     {
-     "symbol": "RDDT",
-     "shares": 0.10613,
-     "entry_price": 88.76,
-     "entry_date": "2026-11-23",
-     "last_price": 94.11
+     "symbol": "EOG",
+     "shares": 0.068333,
+     "entry_price": 143.57,
+     "entry_date": "2026-12-21",
+     "last_price": 143.57
+    },
+    {
+     "symbol": "NVDA",
+     "shares": 0.069362,
+     "entry_price": 141.44,
+     "entry_date": "2026-12-21",
+     "last_price": 141.44
     },
     {
      "symbol": "WDC",
-     "shares": 0.031691,
-     "entry_price": 297.25,
-     "entry_date": "2026-11-23",
-     "last_price": 315.35
+     "shares": 0.026772,
+     "entry_price": 366.45,
+     "entry_date": "2026-12-21",
+     "last_price": 366.45
     },
     {
      "symbol": "MU",
-     "shares": 0.013311,
-     "entry_price": 707.7,
-     "entry_date": "2026-11-23",
-     "last_price": 739.65
+     "shares": 0.012263,
+     "entry_price": 800.0,
+     "entry_date": "2026-12-21",
+     "last_price": 800.0
     },
     {
-     "symbol": "BIRG.IR",
-     "shares": 0.515324,
-     "entry_price": 18.28,
-     "entry_date": "2026-11-23",
-     "last_price": 17.08
+     "symbol": "BAER.SW",
+     "shares": 0.156969,
+     "entry_price": 62.5,
+     "entry_date": "2026-12-21",
+     "last_price": 62.5
+    },
+    {
+     "symbol": "EUROB.AT",
+     "shares": 2.096276,
+     "entry_price": 4.68,
+     "entry_date": "2026-12-21",
+     "last_price": 4.68
     },
     {
      "symbol": "BBVA.MC",
-     "shares": 0.431522,
-     "entry_price": 21.83,
-     "entry_date": "2026-11-23",
-     "last_price": 20.51
+     "shares": 0.469181,
+     "entry_price": 20.91,
+     "entry_date": "2026-12-21",
+     "last_price": 20.91
     },
     {
-     "symbol": "ALPHA.AT",
-     "shares": 2.185642,
-     "entry_price": 4.31,
-     "entry_date": "2026-11-23",
-     "last_price": 3.95
-    },
-    {
-     "symbol": "OXY",
-     "shares": 0.17875,
-     "entry_price": 52.7,
-     "entry_date": "2026-11-23",
-     "last_price": 49.13
+     "symbol": "BIRG.IR",
+     "shares": 0.560925,
+     "entry_price": 17.49,
+     "entry_date": "2026-12-21",
+     "last_price": 17.49
     }
    ],
    "cash": -0.0,
@@ -357,6 +361,10 @@
     {
      "d": "2026-12-16",
      "v": 92.1232
+    },
+    {
+     "d": "2026-12-21",
+     "v": 98.1055
     }
    ]
   },
@@ -463,6 +471,10 @@
     {
      "d": "2026-12-16",
      "v": 94.6823
+    },
+    {
+     "d": "2026-12-21",
+     "v": 99.6245
     }
    ]
   },
@@ -569,6 +581,10 @@
     {
      "d": "2026-12-16",
      "v": 99.1024
+    },
+    {
+     "d": "2026-12-21",
+     "v": 100.1283
     }
    ]
   },
@@ -675,6 +691,10 @@
     {
      "d": "2026-12-16",
      "v": 96.7878
+    },
+    {
+     "d": "2026-12-21",
+     "v": 99.8342
     }
    ]
   }
@@ -1659,7 +1679,287 @@
    "symbol": "OXY",
    "action": "buy",
    "price": 52.7
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "short_top10",
+   "symbol": "PDD",
+   "action": "sell",
+   "price": 87.74
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "short_top10",
+   "symbol": "FNTN.DE",
+   "action": "sell",
+   "price": 27.48
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "short_top10",
+   "symbol": "TGT",
+   "action": "sell",
+   "price": 159.19
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "short_top10",
+   "symbol": "UHR.SW",
+   "action": "sell",
+   "price": 218.9
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "short_top10",
+   "symbol": "GEKTERNA.AT",
+   "action": "sell",
+   "price": 39.6
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "short_top10",
+   "symbol": "PCG",
+   "action": "sell",
+   "price": 14.69
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "short_top10",
+   "symbol": "OFN.SW",
+   "action": "sell",
+   "price": 146.0
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "short_top10",
+   "symbol": "RTO.L",
+   "action": "sell",
+   "price": 375.0
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "short_top10",
+   "symbol": "ORLY",
+   "action": "sell",
+   "price": 86.64
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "short_top10",
+   "symbol": "BELL.SW",
+   "action": "sell",
+   "price": 257.0
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "short_top10",
+   "symbol": "RKLB",
+   "action": "buy",
+   "price": 61.12
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "short_top10",
+   "symbol": "IFX.DE",
+   "action": "buy",
+   "price": 50.0
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "short_top10",
+   "symbol": "INF.L",
+   "action": "buy",
+   "price": 906.8
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "short_top10",
+   "symbol": "KCR.HE",
+   "action": "buy",
+   "price": 29.58
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "short_top10",
+   "symbol": "LAND.SW",
+   "action": "buy",
+   "price": 60.0
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "short_top10",
+   "symbol": "UNI.MI",
+   "action": "buy",
+   "price": 27.45
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "short_top10",
+   "symbol": "DPLM.L",
+   "action": "buy",
+   "price": 7455.0
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "short_top10",
+   "symbol": "LAGR-B.ST",
+   "action": "buy",
+   "price": 240.0
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "short_top10",
+   "symbol": "SRP.L",
+   "action": "buy",
+   "price": 293.0
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "short_top10",
+   "symbol": "CCC.L",
+   "action": "buy",
+   "price": 4970.0
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "long_top10",
+   "symbol": "XTB.WA",
+   "action": "sell",
+   "price": 113.12
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "long_top10",
+   "symbol": "BAER.SW",
+   "action": "sell",
+   "price": 62.5
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "long_top10",
+   "symbol": "ABN.AS",
+   "action": "sell",
+   "price": 37.01
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "long_top10",
+   "symbol": "RDDT",
+   "action": "sell",
+   "price": 113.44
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "long_top10",
+   "symbol": "WDC",
+   "action": "sell",
+   "price": 366.45
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "long_top10",
+   "symbol": "MU",
+   "action": "sell",
+   "price": 800.0
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "long_top10",
+   "symbol": "BIRG.IR",
+   "action": "sell",
+   "price": 17.49
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "long_top10",
+   "symbol": "BBVA.MC",
+   "action": "sell",
+   "price": 20.91
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "long_top10",
+   "symbol": "ALPHA.AT",
+   "action": "sell",
+   "price": 4.12
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "long_top10",
+   "symbol": "OXY",
+   "action": "sell",
+   "price": 50.98
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "long_top10",
+   "symbol": "XTB.WA",
+   "action": "buy",
+   "price": 113.12
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "long_top10",
+   "symbol": "ABN.AS",
+   "action": "buy",
+   "price": 37.01
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "long_top10",
+   "symbol": "EOG",
+   "action": "buy",
+   "price": 143.57
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "long_top10",
+   "symbol": "NVDA",
+   "action": "buy",
+   "price": 141.44
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "long_top10",
+   "symbol": "WDC",
+   "action": "buy",
+   "price": 366.45
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "long_top10",
+   "symbol": "MU",
+   "action": "buy",
+   "price": 800.0
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "long_top10",
+   "symbol": "BAER.SW",
+   "action": "buy",
+   "price": 62.5
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "long_top10",
+   "symbol": "EUROB.AT",
+   "action": "buy",
+   "price": 4.68
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "long_top10",
+   "symbol": "BBVA.MC",
+   "action": "buy",
+   "price": 20.91
+  },
+  {
+   "d": "2026-12-21",
+   "portfolio": "long_top10",
+   "symbol": "BIRG.IR",
+   "action": "buy",
+   "price": 17.49
   }
  ],
- "last_rebalance": "2026-11-23"
+ "last_rebalance": "2026-12-21"
 }
